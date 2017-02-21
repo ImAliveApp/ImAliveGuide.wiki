@@ -21,4 +21,12 @@ interface IDatabaseManager {
 
 For example, we have a Database Manager object that allow us to save and retrieve information from the local database.
 
+There are 12 managers provided by the environment:
+
+1. **[ActionManager](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IActionManager.ts)** The action manager controls what the user see/hear/feel, it allows you to display a message or an image to the user screen, play a sound from your sound resources, vibrate the phone etc..
+2. **[AwarenessManager](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IAwarenessManager.ts)**: The awareness manager allows your character to be aware of the real environment around the phone, it allows you to get information about the current user activity (running, resting etc..), weather, the location of the user and the places (i.e shops) that are near the current user location.
+3. **[CalendarManager](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/ICalendarManager.ts)**: The calendar manager allows you to query for the upcoming events that the user have in this week from the default user calendar that is set in the phone.
+4. **[CharacterManager](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/ICharacterManager.ts)**: The character manager allows you to get information about the state of your character on the screen (get its x,y coordinates, check if he is being dragged by the user, and get its current drawing rotation).
+5. **[ConfigurationManager](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IConfigurationManager.ts)**: The configuration manager allows you to get information about the phone and the system that the character is running on, you can get information about the screen height, width, whether or not the screen is off, get the current system time, the current system language and more.
+6.
  
