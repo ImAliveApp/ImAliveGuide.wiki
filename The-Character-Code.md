@@ -32,3 +32,9 @@ There are 11 managers provided by the environment:
 9. **[RestManager](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IRestManager.ts)**: Allows you to perform GET/POST operations against your online backend.
 10. **[SpeechToTextManager](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/ISpeechToTextManager.ts)**: Allows you to transform speech input from the user into text that you can work with.
 11. **[TextToSpeechManager](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/ITextToSpeechManager.ts)**: Allows you to trasform text output into real sound (using the default text to speech engine in the phone).
+
+## Life Cycle:
+Every character code implements the [IAliveAgent](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IAliveAgent.ts) interface, that interface is used during the lifecycle of the environment, and when certain events happens on the phone.
+
+The methods in this interface are called in this order by the environment:
+
