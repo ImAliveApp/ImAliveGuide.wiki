@@ -16,4 +16,4 @@ Sound resources can be played by your character, their main purpose is to allow 
 The system accepts .Wav, .Mp3 files.
 A sound resource size must not exceed 5MB.
 
-A combination of both Image and Sound resources will get your character much more sympathy from the users!
+**A combination of both Image and Sound resources will get your character much more sympathy from the users!**
