@@ -21,7 +21,7 @@ interface IDatabaseManager {
 
 For example, we have a Database Manager object that allow us to save and retrieve information from the local database.
 
-There are 12 managers provided by the environment:
+There are 11 managers provided by the environment:
 
 1. **[ActionManager](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IActionManager.ts)** The action manager controls what the user see/hear/feel, it allows you to display a message or an image to the user screen, play a sound from your sound resources, vibrate the phone etc..
 2. **[AwarenessManager](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IAwarenessManager.ts)**: The awareness manager allows your character to be aware of the real environment around the phone, it allows you to get information about the current user activity (running, resting etc..), weather, the location of the user and the places (i.e shops) that are near the current user location.
