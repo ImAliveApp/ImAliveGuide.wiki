@@ -29,6 +29,6 @@ There are 11 managers provided by the environment:
 6. **[DatabaseManager](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IDatabaseManager.ts)**: Allows you to save and retrieve information locally.
 7. [MenuManager](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IMenuManager.ts): Allows you to set/change properties of views in your character menu dynamically.
 8. **[ResourceManager](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IResourceManager.ts)**: Allows you to query information about your character resources.
-9. **[RestManager](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IRestManager.ts)**: Allows you to perform GET/POST operation against your online backend.
+9. **[RestManager](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IRestManager.ts)**: Allows you to perform GET/POST operations against your online backend.
 10. **[SpeechToTextManager](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/ISpeechToTextManager.ts)**: Allows you to transform speech input from the user into text that you can work with.
 11. **[TextToSpeechManager](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/ITextToSpeechManager.ts)**: Allows you to trasform text output into real sound (using the default text to speech engine in the phone).
