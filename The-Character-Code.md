@@ -37,4 +37,22 @@ There are 11 managers provided by the environment:
 Every character code implements the [IAliveAgent](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IAliveAgent.ts) interface, that interface is used during the lifecycle of the environment, and when certain events happens on the phone.
 
 The methods in this interface are called in this order by the environment:
+![Lifecycle](https://github.com/hay12396/ImAliveGuide/blob/master/Images/IAliveAgent-LifeCycle.png)
 
+### IAliveAgent methods:
+1. **onTick**: Called every 250ms, this method gets called only if the phone screen is on, and you recieve the current time on the system in milliseconds (currentTime).
+2. **onBackgroundTick**: Called every 75 minutes, this method gets called only if the phone screen is off, and you recieve the current time on the system in milliseconds (currentTime).
+3. **onStart**: Called once the user activates your character, you will receive a managers handler object (where you can get references to the managers) and a list of disabled permissions (permissions which the user disabled).
+4. **onActionReceived**: Called once a certain action happened on the phone (i.e the user connected the phone to a power supply), note that you must register to an action in order to be notified when that action happens, you will receive the action name of the action that occured.
+5. **onMove**: Called when the user moved(dragged) your character across the screen, you will receive the new (newX, newY) and the old (oldX, oldY) position of the character (can be used to infer the direction of the dragging).
+6. **onRelease**: Called when the user stop moving your character, you will receive the current position (currentX, currentY) of the character on the screen.
+7. **onPick**: Called when the user touch your character (also at the begining of every drag), you will receive the current position (currentX, currentY) of the character on the screen.
+8 **onMenuItemSelected**: Called when the user clicked a view in your character menu, you will receive the viewName (Unique) of the view that was clicked.
+9. **onConfigureMenuItems**: Called once the user activates your character, you will receive a MenuBuilder object that you can configure your menu from (set views in the menu), note that this object can only be used in this method, and it is disabled once the method ends.
+10. **onResponseReceived**: Called as a result of a GET/POST request that was initiated by your character (via the RestManager), once the request was processed by your backend and a result is sent back, you will receive the response object in this method (You should JSON the object in your backend and read it once this method is called).
+11. **onLocationReceived**: Called as a result of a Location request that was initiated by your character (via the AwarenessManager), once the request was processed by the phone, this method will be called with the results.
+12. **onUserActivityStateReceived**: Called as a result of a UserActivityState request that was initiated by your character (via the AwarenessManager), once the request was processed by the phone, this method will be called with the results.
+13. **onHeadPhoneStateReceived**: Called as a result of a HeadPhoneState request that was initiated by your character (via the AwarenessManager), once the request was processed by the phone, this method will be called with the results.
+14. **onWeatherReceived**: Called as a result of a Weather request that was initiated by your character (via the AwarenessManager), once the request was processed by the phone, this method will be called with the results.
+15. **onPlacesReceived**: Called as a result of a Places request that was initiated by your character (via the AwarenessManager), once the request was processed by the phone, this method will be called with the results.
+16. **onSpeechRecognitionResults**: Called as a result of a SpeechRecognition request that was initiated by your character (via the SpeechToTextManager), once the request was processed by the phone, this method will be called with the results.
