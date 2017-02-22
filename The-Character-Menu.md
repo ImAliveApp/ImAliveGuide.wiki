@@ -2,6 +2,8 @@
 Every character, in addition to the image on the screen, can choose to have its own menu.
 The character menu purpose is to allow you to display important information to the user and in addition to give the user a convenience way to communicate with your character.
 
+![MenuGrid](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid.png)
+
 The menu itself is a 4x6 grid where you can place certain views in.
 The following views are available:
 
@@ -21,6 +23,19 @@ We configure the views using the [MenuBuilder object](https://github.com/hay1239
 
 ## Views explained:
 ### PictureMenuItem:
-dsa
+The PictureMenuItem view is used to display a picture in the character menu, this view is commonly used as it gives your menu a unique look among other character menus.
+It is recommended to use this view as the top view in the menu, and to display your character cover (or any other nice image resource of your choice).
+Here is an example of how to define a PictureMenuItem:
+```
+        let picture = new PictureMenuItem();
+        picture.InitialX = 0;
+        picture.InitialY = 0;
+        picture.Height = 2;
+        picture.Width = 4;
+        picture.Name = "YourViewId"; //Must be a unique name among your views.
+        picture.PictureResourceName = "YourImage.png";
+```
+![MenuGrid-WithCover](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithCover.png)
+In this example, we defined the PictureMenuItem to be the top view in the menu (InitialX and Y are set to 0), we defined its Height to be 2, and its width to be 4 (it will take palce on the top 8 spots of the menu grid)
 
 **Note**: All of the views in the menu are clickable by the user, and once a view is clicked "onMenuItemSelected" method (of the IAliveAgent interface) is called with the itemName parameter being the Unique name that you gave to your view during this initialization.
