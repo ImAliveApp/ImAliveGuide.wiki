@@ -77,3 +77,16 @@ Each view have two types of properties:
 2. **Dynamic properties**: properties that can be changed at anytime, such as background color, text color etc..
 
 We configure the views using the [MenuBuilder object](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IMenuBuilder.ts) that is received during the "onConfigureMenuItems" method, and we can change dynamic properties of the views at any time using the [MenuManager](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IMenuManager.ts).
+
+For example, this code shows how to define a PictureMenuItem:
+```
+        let picture = new PictureMenuItem();
+        picture.InitialX = 0;
+        picture.InitialY = 2;
+        picture.Height = 1;
+        picture.Width = 2;
+        picture.Name = "YourViewId"; //Must be a unique name among your views.
+        picture.PictureResourceName = "YourImage.png";
+```
+
+**Note**: All of the views in the menu are clickable by the user, and once a view is clicked "onMenuItemSelected" method (of the IAliveAgent interface) is called with the itemName parameter being the Unique name that you gave to your view during this initialization.
