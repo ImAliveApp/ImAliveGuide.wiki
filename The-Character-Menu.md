@@ -167,8 +167,15 @@ Here is an example of how to define the MenuHeader:
         menuHeader.BackgroundColor = "#000000";
 ```
 
+## Changing dynamic properties:
+In order to change dynamic properties outside of the "onConfigureMenuItems" method, we will need to use the MenuManager "setProperty" method.
+Here is an example of how to change the TextColor of a predefined TextBoxMenuItem view with its Name property set to "textBox1":
+```
+     menuManager.setProperty("textBox1", "TextColor", "#555555");
+```
+
 ## Important Notes:
-* All of the views in the menu are clickable by the user, and once a view is clicked "onMenuItemSelected" method (of the IAliveAgent interface) is called with the itemName parameter being the Unique name that you gave to your view during this initialization.
-* All of the values set to the different color properties of the views must be in the hex-rgb pattern: "#RRGGBB", failing to provide color in the correct pattern with automatically set that color to a default color provided by the system.
+* All of the views in the menu are clickable by the user, once a view is clicked, the "onMenuItemSelected" method (of the IAliveAgent interface) is called with the itemName parameter being the Unique name that you have set to your view during the initialization (in the "onConfigureMenuItems" method).
+* All of the values set to the different color properties of the views must be in the 6-HEX-RGB pattern: "#RRGGBB", failing to provide a color in the correct pattern will result that property to be set to a default color provided by the system.
 * Setting incorrect static values to a view will result in that the view will not be added to the Character Menu, i.e setting overlapping views, setting two or more views with the same Name property etc..
-* View name property can NOT be set to "menuheader", as this name is reserved to the menu header himself.
+* View name property can NOT be set to "menuheader", as this name is reserved to the MenuHeader.
