@@ -7,7 +7,10 @@ It is recommended for character creators to upload _sprites_ or _gifs_ of their 
 
 ### Sizes and formats:
 The system accepts .Gif, .Png, .Jpg, .Jpeg files, their Height must be **exactly** 150px.
+
 An image resource size must not exceed 5MB.
+
+If your image is a sprite, each frame height and width should be exacly 150px, and the image can only have one sprite animation in it.
 
 ## Sounds:
 Sound resources can be played by your character, their main purpose is to allow your character to communicate with the user.
