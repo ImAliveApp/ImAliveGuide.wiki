@@ -52,7 +52,7 @@ In this example, we defined the PictureMenuItem to be the top view in the menu (
 2. We can set a .Gif image in the PictureMenuItem to allow animations in the menu.
 
 ### ButtonMenuItem:
-The ButtonMenuItemview is used as a usual button, it is recommended to use this view when you want to allow the user to communicate with your character.
+The ButtonMenuItem view is used as a usual button, it is recommended to use this view when you want to allow the user to communicate with your character.
 Here is an example of how to define a ButtonMenuItem:
 
 ![MenuGrid-WithButton](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithButton.png)
@@ -127,6 +127,30 @@ Here is an example of how to define a CheckBoxMenuItem:
 
 1. **Static**: InitialX, InitialY, Height, Width, Name.
 2. **Dynamic**: Text (showed when the switch is Checked), UncheckedText, TextColor, FrontColor (color of the switch), BackgroundColor, Checked.
+
+### TextBoxMenuItem:
+The TextBoxMenuItem view is used to display text in your menu.
+Here is an example of how to define a TextBoxMenuItem:
+
+![MenuGrid-WithTextBox](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithTextBox.png)
+```
+        let textBox = new TextBoxMenuItem();
+        textBox.InitialX = 0;
+        textBox.InitialY = 4;
+        textBox.Height = 1;
+        textBox.Width = 2;
+        textBox.Name = "textBox";
+        textBox.Text = "Example";
+        textBox.TextColor = "#F56CA4";
+        textBox.BackgroundColor = "#000000";
+```
+
+In this example, we placed the TextBoxMenuItem at (0,0) up to (2,1).
+
+**Properties**:
+
+1. **Static**: InitialX, InitialY, Height, Width, Name.
+2. **Dynamic**: Text, TextColor, BackgroundColor.
 
 
 **Note**: All of the views in the menu are clickable by the user, and once a view is clicked "onMenuItemSelected" method (of the IAliveAgent interface) is called with the itemName parameter being the Unique name that you gave to your view during this initialization.
