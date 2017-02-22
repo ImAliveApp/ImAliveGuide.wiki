@@ -89,7 +89,7 @@ Here is an example of how to define a ProgressBarMenuItem:
 ```
         let progress = new ProgressBarMenuItem();
         progress.InitialX = 0;
-        progress.InitialY = 2;
+        progress.InitialY = 0;
         progress.Height = 1;
         progress.Width = menuBuilder.getMaxColumns();
         progress.TextColor = "#FFFFFF";
@@ -114,8 +114,8 @@ Here is an example of how to define a CheckBoxMenuItem:
 ![MenuGrid-WithCheckBox](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithCheckBox.png)
 ```
         let checkBox = new CheckBoxMenuItem();
-        checkBox.InitialX = 2;
-        checkBox.InitialY = 3;
+        checkBox.InitialX = 0;
+        checkBox.InitialY = 0;
         checkBox.Height = 1;
         checkBox.Width = 2;
         checkBox.Name = "checkBox";
@@ -141,7 +141,7 @@ Here is an example of how to define a TextBoxMenuItem:
 ```
         let textBox = new TextBoxMenuItem();
         textBox.InitialX = 0;
-        textBox.InitialY = 4;
+        textBox.InitialY = 0;
         textBox.Height = 1;
         textBox.Width = 2;
         textBox.Name = "textBox";
