@@ -9,7 +9,7 @@ It is recommended for character creators to upload _sprites_ or _gifs_ of their 
 The system accepts .Gif, .Png, .Jpg, .Jpeg files, their Height must be **exactly** 150px.
 
 An image resource size must not exceed 5MB.
-
+![Sprite Example 150px](https://github.com/hay12396/ImAliveGuide/blob/master/Images/Sprite-Example-150px.png)
 If your image is a sprite, each frame height and width should be exacly 150px, and the image can only have one sprite animation in it.
 
 ## Sounds:
