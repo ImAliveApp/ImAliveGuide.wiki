@@ -37,6 +37,6 @@ Here is an example of how to define a PictureMenuItem:
 ```
 ![MenuGrid-WithCover](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithCover.png)
 
-In this example, we defined the PictureMenuItem to be the top view in the menu (InitialX and Y are set to 0), we defined its Height to be 2, and its width to be 4 (it will take palce on the top 8 spots of the menu grid)
+In this example, we defined the PictureMenuItem to be the top view in the menu (InitialX and Y are set to 0), we defined its Height to be 2, and its width to be 4 (it take place on the top 8 spots of the menu grid)
 
 **Note**: All of the views in the menu are clickable by the user, and once a view is clicked "onMenuItemSelected" method (of the IAliveAgent interface) is called with the itemName parameter being the Unique name that you gave to your view during this initialization.
