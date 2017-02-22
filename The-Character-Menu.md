@@ -27,6 +27,7 @@ We configure the views using the [MenuBuilder object](https://github.com/hay1239
 The PictureMenuItem view is used to display a picture in the character menu, this view is commonly used as it gives your menu a unique look among other character menus.
 It is recommended to use this view as the top view in the menu, and to display your character cover (or any other nice image resource of your choice).
 Here is an example of how to define a PictureMenuItem:
+![MenuGrid-WithCover](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithCover.png)
 ```
         let picture = new PictureMenuItem();
         picture.InitialX = 0;
@@ -36,7 +37,6 @@ Here is an example of how to define a PictureMenuItem:
         picture.Name = "YourViewId"; //Must be a unique name among your views.
         picture.PictureResourceName = "YourImage.png";
 ```
-![MenuGrid-WithCover](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithCover.png)
 
 In this example, we defined the PictureMenuItem to be the top view in the menu (InitialX and Y are set to 0), we defined its Height to be 2, and its width to be 4 (it take place on the top 8 spots of the menu grid).
 
@@ -53,6 +53,7 @@ In this example, we defined the PictureMenuItem to be the top view in the menu (
 ### ButtonMenuItem:
 The ButtonMenuItemview is used as a usual button, it is recommended to use this view when you want to allow the user to communicate with your character.
 Here is an example of how to define a ButtonMenuItem:
+![MenuGrid-WithButton](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithButton.png)
 ```
         let button = new ButtonMenuItem();
         button.InitialX = 0;
@@ -64,7 +65,6 @@ Here is an example of how to define a ButtonMenuItem:
         button.TextColor = "#FFFFFF";
         button.BackgroundColor = "#F56CA4";
 ```
-![MenuGrid-WithButton](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithButton.png)
 
 In this example, we placed the ButtonMenuItem at (0,0) up to (2,1).
 
@@ -78,6 +78,7 @@ The ProgressBarMenuItem view is used to display progress (x out of y).
 This view can be used to show things like Health bar, Mana/Stamina bar, progress bar (of a level or a mission) etc..
 
 Here is an example of how to define a ProgressBarMenuItem:
+![MenuGrid-WithProgressBar](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithProgressBar.png)
 ```
         let progress = new ProgressBarMenuItem();
         progress.InitialX = 0;
@@ -91,7 +92,6 @@ Here is an example of how to define a ProgressBarMenuItem:
         progress.Progress = 0;
         progress.MaxProgress = 100;
 ```
-![MenuGrid-WithProgressBar](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithProgressBar.png)
 
 **Properties**:
 
@@ -103,6 +103,7 @@ The CheckBox view is used to display an On/Off property.
 This view can be used to allow the user to switch between binary states of your logic.
 
 Here is an example of how to define a CheckBoxMenuItem:
+![MenuGrid-WithCheckBox](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithCheckBox.png)
 ```
         let checkBox = new CheckBoxMenuItem();
         checkBox.InitialX = 2;
@@ -117,7 +118,6 @@ Here is an example of how to define a CheckBoxMenuItem:
         checkBox.Checked = true;
         checkBox.UncheckedText = "Unchecked";
 ```
-![MenuGrid-WithCheckBox](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithCheckBox.png)
 
 **Properties**:
 
