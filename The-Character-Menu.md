@@ -130,6 +130,7 @@ Here is an example of how to define a CheckBoxMenuItem:
 
 ### TextBoxMenuItem:
 The TextBoxMenuItem view is used to display text in your menu.
+
 Here is an example of how to define a TextBoxMenuItem:
 
 ![MenuGrid-WithTextBox](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithTextBox.png)
