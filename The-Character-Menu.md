@@ -181,3 +181,4 @@ The "setProperty" method parameters are:
 * All of the values set to the different color properties of the views must be in the 6-HEX-RGB pattern: "#RRGGBB", failing to provide a color in the correct pattern will result that property to be set to a default color provided by the system.
 * Setting incorrect static values to a view will result in that the view will not be added to the Character Menu, i.e setting overlapping views, setting two or more views with the same Name property etc..
 * View name property can NOT be set to "menuheader", as this name is reserved to the MenuHeader.
+* menuBuilder.getMaxColumns() and menuBuilder.getMaxRows() can be used to get the MaxColums and MaxRows count of the character menu grid.
