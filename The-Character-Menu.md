@@ -1,7 +1,7 @@
 Every character, in addition to the image on the screen, can choose to have its own menu.
 The character menu purpose is to allow you to display important information to the user and in addition to give the user a convenience way to communicate with your character.
 
-![MenuGrid](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid.png)
+![MenuGridExamples](https://github.com/hay12396/ImAliveGuide/blob/master/Images/GridSamples.png)
 
 The menu itself is a 4x6 grid where you can place certain views in.
 The following views are available:
