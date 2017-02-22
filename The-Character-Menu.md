@@ -38,7 +38,8 @@ Here is an example of how to define a PictureMenuItem:
 ```
 ![MenuGrid-WithCover](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithCover.png)
 
-In this example, we defined the PictureMenuItem to be the top view in the menu (InitialX and Y are set to 0), we defined its Height to be 2, and its width to be 4 (it take place on the top 8 spots of the menu grid)
+In this example, we defined the PictureMenuItem to be the top view in the menu (InitialX and Y are set to 0), we defined its Height to be 2, and its width to be 4 (it take place on the top 8 spots of the menu grid).
+
 **Properties**:
 
 1. **Static**: InitialX, InitialY, Height, Width, Name.
