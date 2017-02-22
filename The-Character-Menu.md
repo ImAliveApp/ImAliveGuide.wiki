@@ -171,8 +171,10 @@ Here is an example of how to define the MenuHeader:
 In order to change dynamic properties outside of the "onConfigureMenuItems" method, we will need to use the MenuManager "setProperty" method.
 Here is an example of how to change the TextColor of a predefined TextBoxMenuItem view with its Name property set to "textBox1":
 ```
-     menuManager.setProperty("textBox1", "TextColor", "#555555");
+        menuManager.setProperty("textBox1", "TextColor", "#555555");
 ```
+The "setProperty" method parameters are:
+(viewName, propertyName, newValue).
 
 ## Important Notes:
 * All of the views in the menu are clickable by the user, once a view is clicked, the "onMenuItemSelected" method (of the IAliveAgent interface) is called with the itemName parameter being the Unique name that you have set to your view during the initialization (in the "onConfigureMenuItems" method).
