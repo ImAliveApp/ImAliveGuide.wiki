@@ -45,7 +45,9 @@ In this example, we defined the PictureMenuItem to be the top view in the menu (
 1. **Static**: InitialX, InitialY, Height, Width, Name.
 2. **Dynamic**: PictureResourceName.
 
-**Note**: We can set the PictureResourceName property to PictureMenuItem.UseCoverPicture or PictureMenuItem.UseProfilePicture in order to use the CoverPicture/ProfilePicture.
-**Note2**: We can set a .Gif image in the PictureMenuItem to allow animations in the menu.
+**Notes**:
+
+1. We can set the PictureResourceName property to PictureMenuItem.UseCoverPicture or PictureMenuItem.UseProfilePicture in order to use the CoverPicture/ProfilePicture.
+2. We can set a .Gif image in the PictureMenuItem to allow animations in the menu.
 
 **Note**: All of the views in the menu are clickable by the user, and once a view is clicked "onMenuItemSelected" method (of the IAliveAgent interface) is called with the itemName parameter being the Unique name that you gave to your view during this initialization.
