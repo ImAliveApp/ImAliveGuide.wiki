@@ -167,9 +167,6 @@ Here is an example of how to define the MenuHeader:
         menuHeader.BackgroundColor = "#000000";
 ```
 
-## Adding a view to the character menu:
-In the onConfigureMenuItem, once we have defined our view, we can use the menu
-
 ## Important Notes:
 * All of the views in the menu are clickable by the user, and once a view is clicked "onMenuItemSelected" method (of the IAliveAgent interface) is called with the itemName parameter being the Unique name that you gave to your view during this initialization.
 * All of the values set to the different color properties of the views must be in the hex-rgb pattern: "#RRGGBB", failing to provide color in the correct pattern with automatically set that color to a default color provided by the system.
