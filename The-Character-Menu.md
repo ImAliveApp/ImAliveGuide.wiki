@@ -1,4 +1,3 @@
-
 ## The Character Menu:
 Every character, in addition to the image on the screen, can choose to have its own menu.
 The character menu purpose is to allow you to display important information to the user and in addition to give the user a convenience way to communicate with your character.
