@@ -8,7 +8,7 @@ The menu itself is a 4x6 grid where you can place certain views in.
 The following views are available:
 
 1. **MenuHeader**: Controlls the background and front color of the menu header (where the X and - buttons are).
-2. **MenuButtonItem**: used as a normal button.
+2. **ButtonMenuItem**: used as a normal button.
 3. **PictureMenuItem**: a Picture view, used to display an image from your resources.
 4. **CheckBoxMenuItem**: a CheckBox view, an on/off view.
 5. **TextBoxMenuItem**: a TextBox view, used to display text.
@@ -49,5 +49,80 @@ In this example, we defined the PictureMenuItem to be the top view in the menu (
 
 1. We can set the PictureResourceName property to PictureMenuItem.UseCoverPicture or PictureMenuItem.UseProfilePicture in order to use the CoverPicture/ProfilePicture.
 2. We can set a .Gif image in the PictureMenuItem to allow animations in the menu.
+
+### ButtonMenuItem:
+The ButtonMenuItemview is used as a usual button, it is recommended to use this view when you want to allow the user to communicate with your character.
+Here is an example of how to define a ButtonMenuItem:
+```
+        let button = new ButtonMenuItem();
+        button.InitialX = 0;
+        button.InitialY = 0;
+        button.Height = 1;
+        button.Width = 2;
+        button.Name = "button";
+        button.Text = "Example";
+        button.TextColor = "#FFFFFF";
+        button.BackgroundColor = "#F56CA4";
+```
+![MenuGrid-WithButton](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithButton.png)
+
+In this example, we placed the ButtonMenuItem at (0,0) up to (2,1).
+
+**Properties**:
+
+1. **Static**: InitialX, InitialY, Height, Width, Name.
+2. **Dynamic**: Text, TextColor, BackgroundColor.
+
+### ProgressBarMenuItem:
+The ProgressBarMenuItem view is used to display progress (x out of y).
+This view can be used to show things like Health bar, Mana/Stamina bar, progress bar (of a level or a mission) etc..
+
+Here is an example of how to define a ProgressBarMenuItem:
+```
+        let progress = new ProgressBarMenuItem();
+        progress.InitialX = 0;
+        progress.InitialY = 2;
+        progress.Height = 1;
+        progress.Width = menuBuilder.getMaxColumns();
+        progress.TextColor = "#FFFFFF";
+        progress.FrontColor = "#F56CA4";
+        progress.BackgroundColor = "#000000";
+        progress.Name = "healthProgress";
+        progress.Progress = 0;
+        progress.MaxProgress = 100;
+```
+![MenuGrid-WithProgressBar](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithProgressBar.png)
+
+**Properties**:
+
+1. **Static**: InitialX, InitialY, Height, Width, Name.
+2. **Dynamic**: TextColor, FrontColor (of the filled part), Background color (unfilled part), Progress (current progress), MaxProgress.
+
+### CheckBoxMenuItem:
+The CheckBox view is used to display an On/Off property.
+This view can be used to allow the user to switch between binary states of your logic.
+
+Here is an example of how to define a CheckBoxMenuItem:
+```
+        let checkBox = new CheckBoxMenuItem();
+        checkBox.InitialX = 2;
+        checkBox.InitialY = 3;
+        checkBox.Height = 1;
+        checkBox.Width = 2;
+        checkBox.Name = "checkBox";
+        checkBox.Text = "Checked";
+        checkBox.TextColor = "#FFFFFF";
+        checkBox.FrontColor = "#F56CA4";
+        checkBox.BackgroundColor = "#000000";
+        checkBox.Checked = true;
+        checkBox.UncheckedText = "Unchecked";
+```
+![MenuGrid-WithCheckBox](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithCheckBox.png)
+
+**Properties**:
+
+1. **Static**: InitialX, InitialY, Height, Width, Name.
+2. **Dynamic**: Text (showed when the switch is Checked), UncheckedText, TextColor, FrontColor (color of the switch), BackgroundColor, Checked.
+
 
 **Note**: All of the views in the menu are clickable by the user, and once a view is clicked "onMenuItemSelected" method (of the IAliveAgent interface) is called with the itemName parameter being the Unique name that you gave to your view during this initialization.
