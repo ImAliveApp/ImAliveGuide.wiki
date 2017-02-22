@@ -27,6 +27,7 @@ We configure the views using the [MenuBuilder object](https://github.com/hay1239
 The PictureMenuItem view is used to display a picture in the character menu, this view is commonly used as it gives your menu a unique look among other character menus.
 It is recommended to use this view as the top view in the menu, and to display your character cover (or any other nice image resource of your choice).
 Here is an example of how to define a PictureMenuItem:
+
 ![MenuGrid-WithCover](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithCover.png)
 ```
         let picture = new PictureMenuItem();
@@ -53,6 +54,7 @@ In this example, we defined the PictureMenuItem to be the top view in the menu (
 ### ButtonMenuItem:
 The ButtonMenuItemview is used as a usual button, it is recommended to use this view when you want to allow the user to communicate with your character.
 Here is an example of how to define a ButtonMenuItem:
+
 ![MenuGrid-WithButton](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithButton.png)
 ```
         let button = new ButtonMenuItem();
@@ -78,6 +80,7 @@ The ProgressBarMenuItem view is used to display progress (x out of y).
 This view can be used to show things like Health bar, Mana/Stamina bar, progress bar (of a level or a mission) etc..
 
 Here is an example of how to define a ProgressBarMenuItem:
+
 ![MenuGrid-WithProgressBar](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithProgressBar.png)
 ```
         let progress = new ProgressBarMenuItem();
@@ -103,6 +106,7 @@ The CheckBox view is used to display an On/Off property.
 This view can be used to allow the user to switch between binary states of your logic.
 
 Here is an example of how to define a CheckBoxMenuItem:
+
 ![MenuGrid-WithCheckBox](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithCheckBox.png)
 ```
         let checkBox = new CheckBoxMenuItem();
