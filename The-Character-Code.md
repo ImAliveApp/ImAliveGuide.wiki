@@ -56,3 +56,8 @@ The methods in this interface are called in this order by the environment:
 14. **onWeatherReceived**: Called as a result of a Weather request that was initiated by your character (via the AwarenessManager), once the request was processed by the phone, this method will be called with the results.
 15. **onPlacesReceived**: Called as a result of a Places request that was initiated by your character (via the AwarenessManager), once the request was processed by the phone, this method will be called with the results.
 16. **onSpeechRecognitionResults**: Called as a result of a SpeechRecognition request that was initiated by your character (via the SpeechToTextManager), once the request was processed by the phone, this method will be called with the results.
+
+## Important Notes:
+* AwarenessManager, TextToSpeechManager, SpeechToTextManager, CalendarManager and MenuManager are disabled during "onStart" and "onConfigureMenuItems" methods, any attempt to use this managers in this methods will have no effect.
+* To prevent spam, ActionManager.showMessage method can be used only once every 10 seconds.
+* ActionManager.vibrate method can be used only once a minute.
