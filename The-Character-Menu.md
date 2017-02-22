@@ -1,4 +1,3 @@
-
 Every character, in addition to the image on the screen, can choose to have its own menu.
 The character menu purpose is to allow you to display important information to the user and in addition to give the user a convenience way to communicate with your character.
 
@@ -21,6 +20,11 @@ Each view have two types of properties:
 2. **Dynamic properties**: properties that can be changed at anytime, such as background color, text color etc..
 
 We configure the views using the [MenuBuilder object](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IMenuBuilder.ts) that is received during the "onConfigureMenuItems" method, and we can change dynamic properties of the views at any time using the [MenuManager](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IMenuManager.ts).
+
+For example, in order to add a predefined ButtonMenuItem object, we use:
+```
+        menuBuilder.createButton(button);
+```
 
 ## Views explained:
 ### PictureMenuItem:
@@ -153,5 +157,21 @@ In this example, we placed the TextBoxMenuItem at (0,0) up to (2,1).
 1. **Static**: InitialX, InitialY, Height, Width, Name.
 2. **Dynamic**: Text, TextColor, BackgroundColor.
 
+### MenuHeader:
+This view is available in every character menu, it holds a cancel button (which turns off the character) and a minimize button (which minimizes the character menu).
 
-**Note**: All of the views in the menu are clickable by the user, and once a view is clicked "onMenuItemSelected" method (of the IAliveAgent interface) is called with the itemName parameter being the Unique name that you gave to your view during this initialization.
+Here is an example of how to define the MenuHeader:
+```
+        let menuHeader = new MenuHeader();
+        menuHeader.TextColor = "#ffffff";
+        menuHeader.BackgroundColor = "#000000";
+```
+
+## Adding a view to the character menu:
+In the onConfigureMenuItem, once we have defined our view, we can use the menu
+
+## Important Notes:
+* All of the views in the menu are clickable by the user, and once a view is clicked "onMenuItemSelected" method (of the IAliveAgent interface) is called with the itemName parameter being the Unique name that you gave to your view during this initialization.
+* All of the values set to the different color properties of the views must be in the hex-rgb pattern: "#RRGGBB", failing to provide color in the correct pattern with automatically set that color to a default color provided by the system.
+* Setting incorrect static values to a view will result in that the view will not be added to the Character Menu, i.e setting overlapping views, setting two or more views with the same Name property etc..
+* View name property can NOT be set to "menuheader", as this name is reserved to the menu header himself.
