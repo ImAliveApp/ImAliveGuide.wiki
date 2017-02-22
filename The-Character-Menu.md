@@ -7,11 +7,12 @@ The character menu purpose is to allow you to display important information to t
 The menu itself is a 4x6 grid where you can place certain views in.
 The following views are available:
 
-1. **MenuButtonItem**: used as a normal button.
-2. **PictureMenuItem**: a Picture view, used to display an image from your resources.
-3. **CheckBoxMenuItem**: a CheckBox view, an on/off view.
-4. **TextBoxMenuItem**: a TextBox view, used to display text.
-5. **ProgressBarMenuItem**: a Progress bar view.
+1. **MenuHeader**: Controlls the background and front color of the menu header (where the X and - buttons are).
+2. **MenuButtonItem**: used as a normal button.
+3. **PictureMenuItem**: a Picture view, used to display an image from your resources.
+4. **CheckBoxMenuItem**: a CheckBox view, an on/off view.
+5. **TextBoxMenuItem**: a TextBox view, used to display text.
+6. **ProgressBarMenuItem**: a Progress bar view.
 
 This views are defined in the "onConfigureMenuItems" method.
 Each view have two types of properties:
@@ -38,5 +39,12 @@ Here is an example of how to define a PictureMenuItem:
 ![MenuGrid-WithCover](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithCover.png)
 
 In this example, we defined the PictureMenuItem to be the top view in the menu (InitialX and Y are set to 0), we defined its Height to be 2, and its width to be 4 (it take place on the top 8 spots of the menu grid)
+**Properties**:
+
+1. **Static**: InitialX, InitialY, Height, Width, Name.
+2. **Dynamic**: PictureResourceName.
+
+**Note**: We can set the PictureResourceName property to PictureMenuItem.UseCoverPicture or PictureMenuItem.UseProfilePicture in order to use the CoverPicture/ProfilePicture.
+**Note2**: We can set a .Gif image in the PictureMenuItem to allow animations in the menu.
 
 **Note**: All of the views in the menu are clickable by the user, and once a view is clicked "onMenuItemSelected" method (of the IAliveAgent interface) is called with the itemName parameter being the Unique name that you gave to your view during this initialization.
