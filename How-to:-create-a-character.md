@@ -1,7 +1,7 @@
 
 ***
 
-For the video guide, please [click here](www.google.com)
+> For the video guide, please [click here](www.google.com)
 
 ***
 
@@ -21,5 +21,5 @@ In order to create a character, we will need to perform the following steps:
 [[https://github.com/hay12396/ImAliveGuide/blob/master/Images/Character%20Creation%20guide%20images/CharacterCreationPopup-Step.jpg]]
 7.  Click the Create button to finish.
 
-Important Note:
+## Important Note:
 Once you register, you must verify your user by accepting the verification email that was sent to you by the system in order to create a character, unverified users can NOT create characters.
