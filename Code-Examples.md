@@ -4,7 +4,7 @@
 2. The [SMS-reader character](https://github.com/hay12396/SMSReaderCharacter): this is an example of a character that uses the [character menu](https://github.com/hay12396/ImAliveGuide/wiki/The-Character-Menu) and the TextToSpeech engine of the users phone, once the user will receive a sms, this character will read the content of the sms to the user.
 
 ## Templates:
-1. The Character template](https://github.com/hay12396/CharacterTemplate) this is the **base** template for all of the characters, use this as a startup point if you want to persuit your own idea.
+1. The [Skeleton template](https://github.com/hay12396/SkeletonTemplate) this is the **base** template for all of the characters, use this as a startup point if you want to persuit your own idea.
 
 2. The [Action-response template](https://github.com/hay12396/ActionResponseCharacter) is a template that responds to events that occures on the phone by using the correct image and sound resource that is related to the event that occured.
 
