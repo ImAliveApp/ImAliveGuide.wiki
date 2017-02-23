@@ -7,6 +7,7 @@ Every character must be published in order to be displayed in the character list
 Note that if you wish to test your character before publishing, you can navigate to the "CREATIONS" tab in your profile screen in the application, download your character and run it.
 
 Once you are done editing your character and uploading all of its resources, you are ready to publish your character.
+
 Publishing your character is very simple, all you need to do is:
 
 1. Navigate to the character page in the website.
