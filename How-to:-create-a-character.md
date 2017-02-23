@@ -1,16 +1,16 @@
 
 ***
 
-For the video guide, please 
+For the video guide, please [click here](www.google.com)
 
 ***
 
 In order to create a character, we will need to perform the following steps:
 
-1.  Navigate to "the website":www.google.com
+1.  Navigate to [the website](www.google.com).
 
 2.  Login to your user (using the Login button at the top right of the page).
-!https://github.com/hay12396/ImAliveGuide/blob/master/Images/Character%20Creation%20guide%20images/Login-Step.png!
+[[https://github.com/hay12396/ImAliveGuide/blob/master/Images/Character%20Creation%20guide%20images/Login-Step.png]]
 3.  Navigate to our profile (using the Profile button at the top right of the page).
 [[https://github.com/hay12396/ImAliveGuide/blob/master/Images/Character%20Creation%20guide%20images/Profile%20Step.png]]
 4.  Navigate to the CREATIONS tab.
