@@ -1,0 +1,10 @@
+In order to create a character, we will need to perform the following steps:
+
+1.  Navigate to [the webste.](http://www.google.com).
+2.  Login to your user (using the Login button at the top right of the page).
+3.  Navigate to our profile (using the Profile button at the top right of the page).
+4.  Navigate to the CREATIONS tab.
+5.  Click the Plus button (at the bottom right of the page).
+6.  Fill in the information about your character in the popup form.
+
+7.  Click the Create button to finish.
