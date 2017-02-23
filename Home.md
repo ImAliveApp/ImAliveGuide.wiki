@@ -2,4 +2,4 @@
 ### [The Character Code](https://github.com/hay12396/ImAliveGuide/wiki/The-Character-Code)
 ### [The Character Menu](https://github.com/hay12396/ImAliveGuide/wiki/The-Character-Menu)
 ### [Resources](https://github.com/hay12396/ImAliveGuide/wiki/Resources)
-### [Code Samples](https://github.com/hay12396/ImAliveGuide/wiki/Code-Examples)
+### [Code Examples](https://github.com/hay12396/ImAliveGuide/wiki/Code-Examples)
