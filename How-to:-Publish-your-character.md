@@ -13,6 +13,8 @@ Publishing your character is very simple, all you need to do is:
 
 2. Click the blue "Publish" button.
 
+**Note**: In order to unpublish your character, click the blue "publish" button again.
+
 Once the publishing process is done a green message will be displayed indicating that your character has been published successfully.
 If there was an error publishing your character, a red message will be displayed instead indicating what went wrong.
 
@@ -23,3 +25,5 @@ If there was an error publishing your character, a red message will be displayed
 * Character that was previously published and his resources and phone events was removed by its creator, will be automatically unpublished.
 
 * If you wish to know whether or not your character is published, navigate to the character page in the website and check if the blue "publish" button have a white V in it, if it does then your character is published.
+
+* Unpublishing your character will deny further users from downloading him, but users that already have a previously version of him in their phones, will still be able to use him, if you wish to completely disable your character, you must Delete him.
