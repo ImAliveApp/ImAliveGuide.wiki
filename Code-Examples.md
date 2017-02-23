@@ -1,6 +1,7 @@
 ## Characters:
-1. The [Pirate character](https://github.com/hay12396/PirateProject): is an example of a character that uses both image and sound resources, this character is always displayed on the screen, he is very reactive to the user actions on the phone (his mood will change depending on what the user does with his phone).
+1. The [Pirate character](https://github.com/hay12396/PirateProject): this is an example of a character that uses both image and sound resources, this character is always displayed on the screen, he is very reactive to the user actions on the phone (his mood will change depending on what the user does with his phone).
 
+2. The [SMS-reader character](https://github.com/hay12396/SMSReaderCharacter): this is an example of a character that uses the [charactger menu](https://github.com/hay12396/ImAliveGuide/wiki/The-Character-Menu) and the TextToSpeech engine of the users phone, once the user will receive a sms, this character will read the content of the sms to the user.
 
 ## Templates:
 1. The [startup template](https://github.com/hay12396/CharacterTemplate) is the template that you want to have if you just starting to create your character, this is the **base** template of all the characters.
