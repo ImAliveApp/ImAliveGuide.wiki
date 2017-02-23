@@ -1,4 +1,9 @@
-*Note*: for the video guide, please "click here.":www.google.com
+
+***
+
+bq. *For the video guide, please "click here.":www.google.com*
+
+***
 
 In order to create a character, we will need to perform the following steps:
 
