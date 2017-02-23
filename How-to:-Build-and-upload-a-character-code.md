@@ -1,6 +1,6 @@
 
 ***
-> For the video guide, please [click here](www.google.com)
+> **For the video guide, please [click here](www.google.com)**
 
 ***
 
