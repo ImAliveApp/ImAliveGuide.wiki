@@ -29,9 +29,31 @@ The [Action Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/Ch
 10 **terminate**: Allows you to terminate your current character session (this will result in your character being stopped by the system).
 
 ## Use cases:
+**showMessage**:
+showMessage("Message to show") will show that message for 2 seconds on the screen.
 
+**playSound**:
+playSound("mySound.mp3") will play the sound resource "mySound.mp3"
+
+**move**:
+move(5, 5, 250) will move your image 5px right and 5px up within 250ms.
+move(-5, 0, 250) will move your image 5px left within 250ms.
+
+**animateAlpha**:
+animateAlpha(0.0, 250) will change the alpha of your image to be changed from its current alpha to 0 within 250ms.
+
+**draw**:
+draw("myImageResource.png", 2.0, false) will draw that image resource with its width and height will be doubled, the system will not draw it mirrored.
+
+**vibrate**:
+vibrate(250) will vibrate the phone for 250ms.
+
+**rotateImage**:
+rotateImage(40, 250) will rotate the degree of your image by 40 degree from its current rotation degree within 250ms.
+rotateImage(720, 250) will do a full circle rotation twice within 250ms.
 
 ## Important Notes:
 * To prevent spam, showMessage method can be used once every 10 seconds and vibrate method can be used once every 1 minute.
 * Trying to play a sound when there is already a sound playing will result in the system denying the request, so in order to play a new sound, you must stop the old one (using the stopSound) method.
 * The resizeRatio value (on the draw method) is a float value in the range of (0, configurationManager.getMaximalResizeRatio), the system multiply the size (width, height) of your image resource by this value, so this value can be used to make your image smaller or bigger.
+* Only one image resource can be draw on the screen at any given time, attempting to draw another image resource will override the old one.
