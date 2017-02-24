@@ -22,4 +22,5 @@ The [Calendar Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/
 
 ## Important Notes:
 * This manager only works when the phone is connected to the internet, so please make sure that it is before you query for the events (or else you will recieve an empty array).
+
 * The user can choose to disable the permission of characters to access its calendar, you can check whether or not it disabled by going through the disabled permissions in the onStart method (of the IAliveAgent interface) looking for the "CALENDAR" string.
