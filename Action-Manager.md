@@ -62,7 +62,8 @@ The [Action Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/Ch
 `rotateImage(720, 250)` will do a full circle rotation twice within 250ms.
 
 ## Use cases (ideas):
-* It is **higly** recommended to use the `draw` method in order to draw an image resource of your character to the screen, this allows an excellent experience to the user.
+* It is **highly** recommended to use the `draw` method in order to draw an image resource of your character to the screen, this allows an excellent experience to the user.
+
 * You can use the `vibrate` method to prompt a certain feel in the user, such as if your character is angry you can vibrate the device to represent that better.
 
 ## Important Notes:
