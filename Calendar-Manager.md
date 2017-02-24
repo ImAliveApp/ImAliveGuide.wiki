@@ -11,7 +11,7 @@ The [Calendar Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/
 1. `getWeeklyEvents`: Allows you to get the list of events that the user has on its calendar for the current week.
 
 
-## Use cases:
+## Going deeper:
 `getWeeklyEvents` returns an array of objects that implements the [ICalendarEvent interface](https://github.com/hay12396/SkeletonTemplate/blob/master/CharacterTemplate/AliveClasses/Calendar/ICalendarEvent.ts).
 
 ## Important Notes:
