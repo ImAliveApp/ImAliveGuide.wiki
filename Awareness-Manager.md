@@ -12,11 +12,11 @@ interface IAwarenessManager {
 The [Awareness Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/CharacterTemplate/AliveInterfaces/IAwarenessManager.ts)  responsibility is to allow your character to aware of the state of the phone, its location and its surrounding, it allows you to know what is the user doing, where is the user right now and what is around the user.
 
 ## Methods:
-1. **getHeadsetState**: Allows you to check whether or not the headphones are connected to the phone.
-2. **getLocation**: Allows you to check what is the current location of the user.
-3. **getPlaces**: Allows you to check what is around the user (business, special places etc..)
-4. **getUserActivity**: Allows you to get the current activity of the user (i.e if he is standing still, running, driving etc..)
-5. **getWeather**: Allows you to get information about the current weather at the location of the user.
+1. `getHeadsetState`: Allows you to check whether or not the headphones are connected to the phone.
+2. `getLocation`: Allows you to check what is the current location of the user.
+3. `getPlaces`: Allows you to check what is around the user (business, special places etc..)
+4. `getUserActivity`: Allows you to get the current activity of the user (i.e if he is standing still, running, driving etc..)
+5. `getWeather`: Allows you to get information about the current weather at the location of the user.
 
 ## Use cases:
 ### getHeadsetState:
