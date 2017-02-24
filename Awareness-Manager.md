@@ -20,22 +20,22 @@ The [Awareness Manager](https://github.com/hay12396/SkeletonTemplate/blob/master
 
 ## Going deeper:
 ### getHeadsetState:
-`getHeadsetState` will result with the `onHeadphoneStateReceived` method (of the IAliveAgent interface) being called, with its state value being 1 if the headset are plugged in the 2 if they are not.
+Will result with the `onHeadphoneStateReceived` method (of the IAliveAgent interface) being called, with its state value being 1 if the headset are plugged in the 2 if they are not.
 
 ### getLocation:
-`getLocation` will result with the `onLocationReceived` method (of the IAliveAgent interface) being called, the location of the user will be received as an object that implements the [IAliveLocation interface](https://github.com/hay12396/SkeletonTemplate/blob/master/CharacterTemplate/AliveClasses/IAliveLocation.ts).
+Will result with the `onLocationReceived` method (of the IAliveAgent interface) being called, the location of the user will be received as an object that implements the [IAliveLocation interface](https://github.com/hay12396/SkeletonTemplate/blob/master/CharacterTemplate/AliveClasses/IAliveLocation.ts).
 
 ### getPlaces:
-`getPlaces` will result with the `onPlacesReceived` method (of the IAliveAgent interface) being called, the places will be received as an array of objects that implements the [IAlivePlaceLikelihood interface](https://github.com/hay12396/SkeletonTemplate/blob/master/CharacterTemplate/AliveClasses/Places/IAlivePlaceLikelihood.ts).
+Will result with the `onPlacesReceived` method (of the IAliveAgent interface) being called, the places will be received as an array of objects that implements the [IAlivePlaceLikelihood interface](https://github.com/hay12396/SkeletonTemplate/blob/master/CharacterTemplate/AliveClasses/Places/IAlivePlaceLikelihood.ts).
 
 ### getUserActivity:
-`getUserActivity` will result with the `onUserActivityStateReceived` method (of the IAliveAgent interface) being called, the user activity will be recieved as an object that implements the [IAliveUserActivity interface](https://github.com/hay12396/SkeletonTemplate/blob/master/CharacterTemplate/AliveClasses/IAliveUserActivity.ts).
+Will result with the `onUserActivityStateReceived` method (of the IAliveAgent interface) being called, the user activity will be recieved as an object that implements the [IAliveUserActivity interface](https://github.com/hay12396/SkeletonTemplate/blob/master/CharacterTemplate/AliveClasses/IAliveUserActivity.ts).
 
 The state of the user activity can be `IN_VEHICLE, ON_BICYCLE, ON_FOOT, STILL, TILTING, WALKING, RUNNING, UNKNOWN.`
 You will also receive what are the chances that this activity is true (by the getChance method of the IAliveUserActivity interface) 
 
 ### getWeather:
-`getWeather` will result with the `onWeatherReceived` method (of the IAliveAgent interface) being called, the weather will be recieved as an object that implements the [IAliveWeather interace](https://github.com/hay12396/SkeletonTemplate/blob/master/CharacterTemplate/AliveClasses/IAliveWeather.ts).
+Will result with the `onWeatherReceived` method (of the IAliveAgent interface) being called, the weather will be recieved as an object that implements the [IAliveWeather interace](https://github.com/hay12396/SkeletonTemplate/blob/master/CharacterTemplate/AliveClasses/IAliveWeather.ts).
 
 The weather description can be `CLEAR, CLOUDY, FOGGY, HAZY, ICY, RAINY, SNOWY, STORMY, WINDY, UNKNOWN`.
 
