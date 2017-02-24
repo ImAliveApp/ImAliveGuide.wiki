@@ -30,27 +30,36 @@ The [Action Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/Ch
 
 ## Use cases:
 **showMessage**:
-showMessage("Message to show") will show that message for 2 seconds on the screen.
+
+`showMessage("Message to show")` will show that message for 2 seconds on the screen.
 
 **playSound**:
-playSound("mySound.mp3") will play the sound resource "mySound.mp3"
+
+`playSound("mySound.mp3")` will play the sound resource "mySound.mp3"
 
 **move**:
-move(5, 5, 250) will move your image 5px right and 5px up within 250ms.
-move(-5, 0, 250) will move your image 5px left within 250ms.
+
+`move(5, 5, 250)` will move your image 5px right and 5px up within 250ms.
+
+`move(-5, 0, 250)` will move your image 5px left within 250ms.
 
 **animateAlpha**:
-animateAlpha(0.0, 250) will change the alpha of your image to be changed from its current alpha to 0 within 250ms.
+
+`animateAlpha(0.0, 250)` will change the alpha of your image to be changed from its current alpha to 0 within 250ms.
 
 **draw**:
-draw("myImageResource.png", 2.0, false) will draw that image resource with its width and height will be doubled, the system will not draw it mirrored.
+
+`draw("myImageResource.png", 2.0, false)` will draw that image resource with its width and height will be doubled, the system will not draw it mirrored.
 
 **vibrate**:
-vibrate(250) will vibrate the phone for 250ms.
+
+`vibrate(250)` will vibrate the phone for 250ms.
 
 **rotateImage**:
-rotateImage(40, 250) will rotate the degree of your image by 40 degree from its current rotation degree within 250ms.
-rotateImage(720, 250) will do a full circle rotation twice within 250ms.
+
+`rotateImage(40, 250)` will rotate the degree of your image by 40 degree from its current rotation degree within 250ms.
+
+`rotateImage(720, 250)` will do a full circle rotation twice within 250ms.
 
 ## Important Notes:
 * To prevent spam, showMessage method can be used once every 10 seconds and vibrate method can be used once every 1 minute.
