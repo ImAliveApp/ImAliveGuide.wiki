@@ -66,3 +66,4 @@ The [Action Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/Ch
 * Trying to play a sound when there is already a sound playing will result in the system denying the request, so in order to play a new sound, you must stop the old one (using the stopSound) method.
 * The resizeRatio value (on the draw method) is a float value in the range of (0, configurationManager.getMaximalResizeRatio), the system multiply the size (width, height) of your image resource by this value, so this value can be used to make your image smaller or bigger.
 * Only one image resource can be draw on the screen at any given time, attempting to draw another image resource will override the old one.
+* `resetDrawingState` method is really usefull when you have to animate the alpha and the rotation of your image alot, instead of keeping this values for later reset you can just use this method to reset them to their original values.
