@@ -32,7 +32,7 @@ The [Configuration Manager](https://github.com/hay12396/PirateCharacter/blob/mas
 9. `getCurrentTime`: Allows you to get the current time on the device, this method will return an object that implements the [ICurrentTime interface](https://github.com/hay12396/SkeletonTemplate/blob/master/SkeletonTemplate/AliveClasses/ICurrentTime.ts).
 10. `getMaximalResizeRatio`: Allows you to get the maximum resizeRatio (of the draw method) that you can use.
 11. `getSystemLanguage`: Allows you to get main language of the system.
-12. `getSystemISO3Language`: Allows you to get the main language of the system in the [ISO3](https://unstats.un.org/unsd/tradekb/Knowledgebase/Country-Code) form.
+12. `getSystemISO3Language`: Allows you to get the main language of the system in the [ISO 639-2](https://www.loc.gov/standards/iso639-2/php/code_list.php) form.
 13. `getSystemCountry`: Allows you to get the country of the user.
 14. `getSystemISO3Country`: Allows you to get the country of the user in the [ISO3](https://unstats.un.org/unsd/tradekb/Knowledgebase/Country-Code) form.
 
