@@ -17,18 +17,21 @@ interface IActionManager {
 The [Action Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/CharacterTemplate/AliveInterfaces/IActionManager.ts) main responsibility is to work with your resources, through this manager you can play sound resources on the phone, draw image resources on the user screen and manipulate the image resources to your wish (rotate, change alpha, mirror etc..)
 
 ## Methods:
-1. showMessage: Allows your character to display a text message on the screen, it accepts the message that you wish to display.
-2. playSound: Allows you to activate a sound resource, it accepts the name of the sound that you wish to activate.
-3. stopSound: Allows you to stop playing the sound that you had just activated.
-4. move: Allows you to move the image resource that you draw on the screen to a new position, it accepts X,Y that indicates how much you wish to move in the X and Y axis and the duration (how long would you like the animation it to take).
-5. animateAlpha: Allows you to change the alpha (A.K.A opacity) of the image resource that you draw to the screen, it accepts a float value (0-1) of your goal alpha and the duration (how long would you like the animation it to take).
-6. draw: Allows you to draw an image resource to the screen, it accepts the name of the image resource that you wish to draw, the resize ratio that you wish the system to use and whether or not to draw the image mirrored.
-7. vibrate: Allows you to vibrate the phone, it accepts the duration that you wish the vibration to take.
-8. rotateImage: Allows you to rotate the image resource that you draw on the screen, it accepts the degree of the rotation and the duration of the rotation.
-9. resetDrawingState: Allows you to reset the state of the image resource on the screen to its original state (with its normal rotation and alpha).
-10 terminate: Allows you to terminate your current character session (this will result in your character being stopped by the system).
+1. **showMessage**: Allows your character to display a text message on the screen, it accepts the message that you wish to display.
+2. **playSound**: Allows you to activate a sound resource, it accepts the name of the sound that you wish to activate.
+3. **stopSound**: Allows you to stop playing the sound that you had just activated.
+4. **move**: Allows you to move the image resource that you draw on the screen to a new position, it accepts X,Y that indicates how much you wish to move in the X and Y axis and the duration (how long would you like the animation it to take).
+5. **animateAlpha**: Allows you to change the alpha (A.K.A opacity) of the image resource that you draw to the screen, it accepts a float value (0-1) of your goal alpha and the duration (how long would you like the animation it to take).
+6. **draw**: Allows you to draw an image resource to the screen, it accepts the name of the image resource that you wish to draw, the resize ratio that you wish the system to use and whether or not to draw the image mirrored.
+7. **vibrate**: Allows you to vibrate the phone, it accepts the duration that you wish the vibration to take.
+8. **rotateImage**: Allows you to rotate the image resource that you draw on the screen, it accepts the degree of the rotation and the duration of the rotation.
+9. **resetDrawingState**: Allows you to reset the state of the image resource on the screen to its original state (with its normal rotation and alpha).
+10 **terminate**: Allows you to terminate your current character session (this will result in your character being stopped by the system).
 
 ## Use cases:
 
 
 ## Important Notes:
+* To prevent spam, showMessage method can be used once every 10 seconds and vibrate method can be used once every 1 minute.
+* Trying to play a sound when there is already a sound playing will result in the system denying the request, so in order to play a new sound, you must stop the old one (using the stopSound) method.
+* The resizeRatio value (on the draw method) is a float value in the range of (0, configurationManager.getMaximalResizeRatio), the system multiply the size (width, height) of your image resource by this value, so this value can be used to make your image smaller or bigger.
