@@ -18,7 +18,7 @@ The [Awareness Manager](https://github.com/hay12396/SkeletonTemplate/blob/master
 4. `getUserActivity`: Allows you to get the current activity of the user (i.e if he is standing still, running, driving etc..)
 5. `getWeather`: Allows you to get information about the current weather at the location of the user.
 
-## Use cases:
+## Going deeper:
 ### getHeadsetState:
 `getHeadsetState` will result with the `onHeadphoneStateReceived` method (of the IAliveAgent interface) being called, with its state value being 1 if the headset are plugged in the 2 if they are not.
 
