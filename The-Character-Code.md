@@ -60,9 +60,9 @@ The methods in this interface are called in this order by the environment:
 ## Important Notes:
 * AwarenessManager, TextToSpeechManager, SpeechToTextManager, CalendarManager and MenuManager are disabled during `onStart` and `onConfigureMenuItems` methods, any attempt to use this managers in this methods will have no effect.
 
-* To prevent spam, ActionManager.showMessage method can be used only once every 10 seconds.
+* To prevent spam, `ActionManager.showMessage` method can be used only once every 10 seconds.
 
-* ActionManager.vibrate method can be used only once a minute.
+* `ActionManager.vibrate` method can be used only once a minute.
 
 ## Code Samples:
 Take a look at our [code samples](https://github.com/hay12396/ImAliveGuide/wiki/Code-Examples) if you wish to see how everything works in practice.
