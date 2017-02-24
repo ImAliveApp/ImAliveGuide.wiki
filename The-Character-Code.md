@@ -34,10 +34,10 @@ There are 11 managers provided by the environment:
 11. **[TextToSpeechManager](https://github.com/hay12396/ImAliveGuide/wiki/Text-To-Speech-Manager)**: Allows you to trasform text output into real sound (using the default text to speech engine in the phone).
 
 ## Life Cycle:
-Every character code implements the [IAliveAgent](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IAliveAgent.ts) interface, that interface is used during the lifecycle of the environment, and when [certain events](https://github.com/hay12396/ImAliveGuide/wiki/Phone-events) happens on the phone.
+Every character code implements the [IAliveAgent](https://github.com/hay12396/SkeletonTemplate/blob/master/SkeletonTemplate/AliveInterfaces/IAliveAgent.ts) interface, that interface is used during the lifecycle of the environment, and when [certain events](https://github.com/hay12396/ImAliveGuide/wiki/Phone-events) happens on the phone.
 
 The methods in this interface are called in this order by the environment:
-![Lifecycle](https://github.com/hay12396/ImAliveGuide/blob/master/Images/IAliveAgent-LifeCycle.png)
+![Lifecycle](https://github.com/hay12396/ImAliveGuide/blob/master/Images/methods-lifecycle.png)
 
 ### IAliveAgent methods:
 1. `onTick`: Called every 250ms, this method gets called only if the phone screen is on, and you recieve the current time on the system in milliseconds (currentTime).
