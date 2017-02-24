@@ -14,7 +14,7 @@ interface IActionManager {
 ```
 
 ## Responsibility
-The [Action Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/CharacterTemplate/AliveInterfaces/IActionManager.ts) main responsibility is to work with your resources, through this manager you can play sound resources on the phone, draw image resources on the user screen and manipulate the image resources to your wish (rotate, change alpha, mirror etc..)
+The [Action Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/CharacterTemplate/AliveInterfaces/IActionManager.ts) responsibility is to work with your resources, through this manager you can play sound resources on the phone, draw image resources on the user screen and manipulate the image resources to your wish (rotate, change alpha, mirror etc..)
 
 ## Methods:
 1. `showMessage`: Allows your character to display a text message on the screen, it accepts the message that you wish to display.
