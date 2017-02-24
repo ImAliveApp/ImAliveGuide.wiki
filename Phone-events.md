@@ -66,15 +66,44 @@ here is the list of all the available phone events, with a brief explanation abo
 
 * `PACKAGE_NEEDS_VERIFICATION`: Indicates that a message was Sent to the system package verifier when a package needs to be verified.
 
-* ``: 
+* `PACKAGE_REMOVED`: Indicates that An existing application package has been removed from the device.
 
-* ``: 
+* `PACKAGE_VERIFIED`: Indicates that a package was verified.
 
-* ``: 
+* `PROVIDER_CHANGED`: Indicates that some content providers have parts of their namespace where they publish new events or items that the user may be especially interested in.
 
-* ``: 
+* `USER_PRESENT`: Indicates that a user is present after device wakes up (e.g when the keyguard is gone).
 
-* ``: 
+* `SMS_RECEIVED`: Indicates that the user received a sms.
 
-* ``: 
+* `INCOMING_CALL`: Indicates that the user is receiving a phone call.
 
+* `CALL_ENDED`: Indicates the end of a phone call.
+
+* `CHARACTER_ACTIVATION`: Indicates an activation of a character.
+
+* `AIRPLANE_MODE_ON`: The user has switched the phone into Airplane Mode.
+
+* `AIRPLANE_MODE_OFF`: The user has switched the phone out of Airplane Mode.
+
+* `ON_PICK`: Indicates that the user picked the character.
+
+* `ON_RELEASE`: Indicates that the user released the character.
+
+* `ON_FALLING_LEFT`: Indicates that the user is tilting the device to the left.
+
+* `ON_FALLING_RIGHT`: Indicates that the user is tilting the device to the right.
+
+* `WIFI_ON`: Indicates that the device has been connected to the wifi.
+
+* `WIFI_OFF`: Indicates that the device has been disconnected from the wifi.
+
+* `MOBILE_INTERNET_ON`: Indicates that the device was has been connected to the mobile internet.
+
+* `MOBILE_INTERNET_OFF`: Indicates that the device has been disconnected from the mobile internet.
+
+* `WALLPAPER_CHANGED`: Indicates that the user has changed his wallpaper.
+
+* `BLUETOOTH_CONNECTED`: Indicates that a bluetooth device has been plugged to the phone.
+
+* `BLUETOOTH_DISCONNECTED`: Indicates that a bluetooth device has been unplugged from the phone.
