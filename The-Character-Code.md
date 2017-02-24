@@ -34,7 +34,7 @@ There are 11 managers provided by the environment:
 11. **[TextToSpeechManager](https://github.com/hay12396/ImAliveGuide/wiki/Text-To-Speech-Manager)**: Allows you to trasform text output into real sound (using the default text to speech engine in the phone).
 
 ## Life Cycle:
-Every character code implements the [IAliveAgent](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IAliveAgent.ts) interface, that interface is used during the lifecycle of the environment, and when certain events happens on the phone.
+Every character code implements the [IAliveAgent](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IAliveAgent.ts) interface, that interface is used during the lifecycle of the environment, and when [certain events](https://github.com/hay12396/ImAliveGuide/wiki/Phone-events) happens on the phone.
 
 The methods in this interface are called in this order by the environment:
 ![Lifecycle](https://github.com/hay12396/ImAliveGuide/blob/master/Images/IAliveAgent-LifeCycle.png)
@@ -43,7 +43,7 @@ The methods in this interface are called in this order by the environment:
 1. `onTick`: Called every 250ms, this method gets called only if the phone screen is on, and you recieve the current time on the system in milliseconds (currentTime).
 2. `onBackgroundTick`: Called every 75 minutes, this method gets called only if the phone screen is off, and you recieve the current time on the system in milliseconds (currentTime).
 3. `onStart`: Called once the user activates your character, you will receive a managers handler object (where you can get references to the managers) and a list of disabled permissions (permissions which the user disabled).
-4. `onPhoneEventOccurred`: Called once a certain action happened on the phone (i.e the user connected the phone to a power supply), note that you must register to a phone event in order to be notified when that event happens, you will receive the event name of the event that occurred.
+4. `onPhoneEventOccurred`: Called once a [phone event occurred](https://github.com/hay12396/ImAliveGuide/wiki/Phone-events) on the phone (i.e the user connected the phone to a power supply), note that you must register to a phone event in order to be notified when that event happens, you will receive the event name of the event that occurred.
 5. `onMove`: Called when the user moved(dragged) your character across the screen, you will receive the new (newX, newY) and the old (oldX, oldY) position of the character (can be used to infer the direction of the dragging).
 6. `onRelease`: Called when the user stop moving your character, you will receive the current position (currentX, currentY) of the character on the screen.
 7. `onPick`: Called when the user touch your character (also at the begining of every drag), you will receive the current position (currentX, currentY) of the character on the screen. 
