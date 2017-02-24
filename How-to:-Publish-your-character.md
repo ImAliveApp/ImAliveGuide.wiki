@@ -23,7 +23,7 @@ If there was an error publishing your character, a red message will be displayed
 
 * A character **must** be registered to atleast one phone event or it **must** have atleast one resource uploaded in order to be published.
 
-* Character that was previously published and his resources and phone events was removed by its creator, will be automatically unpublished.
+* Character that was previously published and his resources and phone events was removed by its creator, will be unpublished automatically.
 
 * If you wish to know whether or not your character is published, navigate to the character page in the website and check if the blue "publish" button have a white V in it, if it does then your character is published.
 
