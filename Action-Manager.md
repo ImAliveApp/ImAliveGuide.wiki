@@ -28,7 +28,7 @@ The [Action Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/Ch
 9. **resetDrawingState**: Allows you to reset the state of the image resource on the screen to its original state (with its normal rotation and alpha).
 10 **terminate**: Allows you to terminate your current character session (this will result in your character being stopped by the system).
 
-## Use cases:
+## Use samples:
 **showMessage**:
 
 `showMessage("Message to show")` will show that message for 2 seconds on the screen.
