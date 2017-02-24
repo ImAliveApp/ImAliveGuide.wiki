@@ -9,7 +9,7 @@ interface IAwarenessManager {
 ```
 
 ## Responsibility
-The [Awareness Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/CharacterTemplate/AliveInterfaces/IAwarenessManager.ts) main responsibility is to allow your character to aware of the state of the phone, its location and its surrounding, it allows you to know what is the user doing, where is the user right now and what is around the user.
+The [Awareness Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/CharacterTemplate/AliveInterfaces/IAwarenessManager.ts)  responsibility is to allow your character to aware of the state of the phone, its location and its surrounding, it allows you to know what is the user doing, where is the user right now and what is around the user.
 
 ## Methods:
 1. **getHeadsetState**: Allows you to check whether or not the headphones are connected to the phone.
