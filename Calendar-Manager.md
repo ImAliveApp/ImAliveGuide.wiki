@@ -13,7 +13,12 @@ The [Calendar Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/
 
 ## Going deeper:
 ### getWeeklyEvents:
-Returns an array of objects that implements the [ICalendarEvent interface](https://github.com/hay12396/SkeletonTemplate/blob/master/CharacterTemplate/AliveClasses/Calendar/ICalendarEvent.ts).
+`getWeeklyEvents` returns an array of objects that implements the [ICalendarEvent interface](https://github.com/hay12396/SkeletonTemplate/blob/master/CharacterTemplate/AliveClasses/Calendar/ICalendarEvent.ts).
+
+## Use cases (ideas):
+* You can use the `getWeeklyEvents` to see if there is any event that might be important for the user (such as a birthday) and remind the user about that event at the appropriate time.
+
+* You can use the `getWeeklyEvents` to understand the type of the user so you can improve your communication with him.
 
 ## Important Notes:
 * This manager only works when the phone is connected to the internet, so please make sure that it is before you query for the events (or else you will recieve an empty array).
