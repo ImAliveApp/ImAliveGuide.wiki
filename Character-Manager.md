@@ -17,9 +17,9 @@ The [Character Manager](https://github.com/hay12396/PirateCharacter/blob/master/
 4. `getCurrentDrawingRotation`: Allows you to get the current rotation degree of your character.
 
 ## Use cases (ideas):
-`getCurrentCharacterXPosition` and `getCurrentCharacterYPosition` methods can be used to check where are you on the screen, this information can be used for alot of things, such as implementing a gravity for your character (check if the character Y position is not at the bottom on the screen).
+* `getCurrentCharacterXPosition` and `getCurrentCharacterYPosition` methods can be used to check where are you on the screen, this information can be used for alot of things, such as implementing a gravity for your character (check if the character Y position is not at the bottom on the screen).
 
-`isCharacterBeingDragged` can be used to change the currently image resource of your character to an animated image of your character being dragged.
+* `isCharacterBeingDragged` can be used to change the currently image resource of your character to an animated image of your character being dragged.
 
 ## Important Notes:
 * Both `getCurrentCharacterXPosition` and `getCurrentCharacterYPosition` methods returns the coordinates in pixels, you can use the configurationManagers `getScreenHeight` and `getScreenWidth` methods to know how near you to the screen borders.
