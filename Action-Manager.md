@@ -29,33 +29,33 @@ The [Action Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/Ch
 10 `terminate`: Allows you to terminate your current character session (this will result in your character being stopped by the system).
 
 ## Going deeper:
-**showMessage**:
+### showMessage:
 
 `showMessage("Message to show")` will show that message for 2 seconds on the screen.
 
-**playSound**:
+### playSound:
 
 `playSound("mySound.mp3")` will play the sound resource "mySound.mp3"
 
-**move**:
+### move:
 
 `move(5, 5, 250)` will move your image 5px right and 5px up within 250ms.
 
 `move(-5, 0, 250)` will move your image 5px left within 250ms.
 
-**animateAlpha**:
+### animateAlpha:
 
 `animateAlpha(0.0, 250)` will change the alpha of your image to be changed from its current alpha to 0 within 250ms.
 
-**draw**:
+### draw:
 
 `draw("myImageResource.png", 2.0, false)` will draw that image resource with its width and height will be doubled, the system will not draw it mirrored.
 
-**vibrate**:
+### vibrate:
 
 `vibrate(250)` will vibrate the phone for 250ms.
 
-**rotateImage**:
+### rotateImage:
 
 `rotateImage(40, 250)` will rotate the degree of your image by 40 degree from its current rotation degree within 250ms.
 
