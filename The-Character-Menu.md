@@ -1,4 +1,4 @@
-Every character, in addition to the image on the screen, can choose to have its own menu.
+Every character, in addition to their image on the screen, can choose to have its own menu.
 The character menu purpose is to allow you to display important information to the user and in addition to give the user a convenience way to communicate with your character.
 
 ![MenuGridExample](https://github.com/hay12396/ImAliveGuide/blob/master/Images/Grid-Samples.png)
