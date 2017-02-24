@@ -1,4 +1,4 @@
-There code of the character is written in Javascript, and its purpose is to communicate with the environment that the application provides.
+The code of the character is written in Javascript, and its purpose is to communicate with the environment that the application provides.
 Once the character code is initialized, it receives objects from the environment and he can use this objects to communicate back and forth with the environment.
 
 ## Interface System:
