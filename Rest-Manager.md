@@ -1,3 +1,7 @@
+***
+> **For the video guide, please [click here](www.google.com)**
+
+***
 ```
 interface IRestManager {
     postObject(path: string, json: string): void;
