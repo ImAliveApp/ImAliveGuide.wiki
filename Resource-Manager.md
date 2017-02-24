@@ -1,3 +1,7 @@
+***
+> **For the video guide, please [click here](www.google.com)**
+
+***
 ```
 interface IResourceManager {
     getResourceByName(resourceName: string): IAliveResource;
