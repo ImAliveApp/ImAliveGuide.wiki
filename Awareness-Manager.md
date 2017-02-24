@@ -39,6 +39,15 @@ You will also receive what are the chances that this activity is true (by the ge
 
 The weather description can be `CLEAR, CLOUDY, FOGGY, HAZY, ICY, RAINY, SNOWY, STORMY, WINDY, UNKNOWN`.
 
+## Use cases (ideas);
+* You can use the `getHeadsetState` method to create a secret like feeling in the user (You can decide to tell secrets to the user only if the headset are on).
+
+* You can use the `getPlaces` method to see what is around the user, if there is a shop nearby you can ask the user to go shopping (while displaying a specific image resource to the user).
+
+* You can use the `getUserActivity` method to know how to act, if there user is driving you may want to stay out of his way, if he is running you may want to play some nice sound for him.
+
+* You can use the `getWeather` method to decide which image resource pack to use, if it is a sunny day, you can display a sunny image resource, if it is a snowy day, you can choose image pack where your character is wearing warm clothes.
+
 ## Important Notes:
 * `getLocation` ,`getPlaces` and `getWeather` only works when the phone is connected to the internet and the location services is on, so before you use this methods make sure that this conditions are met (you can use the configuration manager to check that).
 * Even if the location services are on, the user can choose to disable the permission of characters to use the location services, you can check whether or not it disabled by going through the disabled permissions in the onStart method (of the IAliveAgent interface) looking for the `"LOCATION"` string.
