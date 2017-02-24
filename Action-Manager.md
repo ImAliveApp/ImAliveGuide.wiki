@@ -71,11 +71,11 @@ The [Action Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/Ch
 * You can use the `vibrate` method to prompt a certain feel in the user, such as if your character is angry you can vibrate the device to represent that better.
 
 ## Important Notes:
-* To prevent spam, showMessage method can be used once every 10 seconds and vibrate method can be used once every 1 minute.
+* To prevent spam, `showMessage` method can be used once every 10 seconds and vibrate method can be used once every 1 minute.
 
-* Trying to play a sound when there is already a sound playing will result in the system denying the request, so in order to play a new sound, you must stop the old one (using the stopSound) method.
+* Trying to play a sound when there is already a sound playing will result in the system denying the request, so in order to play a new sound, you must stop the old one (using the `stopSound`) method.
 
-* The resizeRatio value (on the draw method) is a float value in the range of (0, configurationManager.getMaximalResizeRatio), the system multiply the size (width, height) of your image resource by this value, so this value can be used to make your image smaller or bigger.
+* The resizeRatio value (on the draw method) is a float value in the range of (0, `configurationManager.getMaximalResizeRatio`), the system multiply the size (width, height) of your image resource by this value, so this value can be used to make your image smaller or bigger.
 
 * Only one image resource can be draw on the screen at any given time, attempting to draw another image resource will override the old one.
 
