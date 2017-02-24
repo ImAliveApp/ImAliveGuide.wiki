@@ -39,3 +39,5 @@ As both GET/POST operations are async, once your server will finish processing t
 * The `postObject` method allows you to send only one object in the request body, if you wish to send complicated objects, please use the built it `JSON.stringify` to make a JSON out of it first.
 
 * Both operations are possible only if the user is connected to the internet, so before you perform any operation please ensure that first (using the [Configuration manager](https://github.com/hay12396/ImAliveGuide/wiki/Configuration-Manager)).
+
+* The user can choose to disable the permission of characters to access the internet, you can check whether or not it disabled by going through the disabled permissions in the onStart method (of the IAliveAgent interface) looking for the "INTERNET" string.
