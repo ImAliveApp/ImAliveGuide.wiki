@@ -23,4 +23,5 @@ The [Character Manager](https://github.com/hay12396/PirateCharacter/blob/master/
 
 ## Important Notes:
 * Both `getCurrentCharacterXPosition` and `getCurrentCharacterYPosition` methods returns the coordinates in pixels, you can use the configurationManagers `getScreenHeight` and `getScreenWidth` methods to know how near you to the screen borders.
+
 * isCharacterBeingDragged returns true or false depending on whether or not your character (currently displayed image resource) is being dragged by the user, because the character image may get in the way of the user, it is impossible to deny the user from moving your character.
