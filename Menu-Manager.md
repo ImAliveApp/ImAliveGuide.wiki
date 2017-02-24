@@ -12,7 +12,7 @@ The [MenuManager](https://github.com/hay12396/SkeletonTemplate/blob/master/Skele
 
 ## Going deeper:
 ### setProperty:
-`setProperty("myViewName", "TextColor", "#FF0000") will change the text color (a dynamic property) of a view named `myViewName` to `#FF0000`
+`setProperty("myViewName", "TextColor", "#FF0000")` will change the text color (a dynamic property) of a view named `myViewName` to `#FF0000`
 
 ## Use cases (ideas):
 * You can use this manager to change the text that certain views in the character menu are displaying in order to communicate with the user.
