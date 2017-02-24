@@ -27,7 +27,7 @@ There are 11 managers provided by the environment:
 4. **[CharacterManager](https://github.com/hay12396/ImAliveGuide/wiki/Character-Manager)**: Allows you to get information about the state of your character on the screen (get its x,y coordinates, check if he is being dragged by the user, and get its current drawing rotation).
 5. **[ConfigurationManager](https://github.com/hay12396/ImAliveGuide/wiki/Configuration-Manager)**: Allows you to get information about the phone and the system that the character is running on, you can get information about the screen height, width, whether or not the screen is off, get the current system time, the current system language and more.
 6. **[DatabaseManager](https://github.com/hay12396/ImAliveGuide/wiki/Database-Manager)**: Allows you to save and retrieve information locally.
-7. [MenuManager](https://github.com/hay12396/ImAliveGuide/wiki/Menu-Manager): Allows you to set/change properties of views in your character menu dynamically.
+7. **[MenuManager](https://github.com/hay12396/ImAliveGuide/wiki/Menu-Manager)**: Allows you to set/change properties of views in your character menu dynamically.
 8. **[ResourceManager](https://github.com/hay12396/ImAliveGuide/wiki/Resource-Manager)**: Allows you to query information about your character resources.
 9. **[RestManager](https://github.com/hay12396/ImAliveGuide/wiki/Rest-Manager)**: Allows you to perform GET/POST operations against your online backend.
 10. **[SpeechToTextManager](https://github.com/hay12396/ImAliveGuide/wiki/Speech-To-Text-Manager)**: Allows you to transform speech input from the user into text that you can work with.
