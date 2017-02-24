@@ -1,3 +1,7 @@
+***
+> **For the video guide, please [click here](www.google.com)**
+
+***
 ```
 interface IDatabaseManager {
     saveObject(key: string, value: string): boolean;
