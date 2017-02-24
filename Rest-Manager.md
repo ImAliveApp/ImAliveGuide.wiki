@@ -1,0 +1,37 @@
+```
+interface IRestManager {
+    postObject(path: string, json: string): void;
+    getObject(path: string): void;
+}
+```
+
+## Responsibility
+The [Rest Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/SkeletonTemplate/AliveInterfaces/IRestManager.ts)  responsibility is to perform GET/POST operations against your server.
+
+## Methods:
+1. `getObject`: Performs a GET operation against your server.
+2. `postObject`: Performs a POST operation against your server.
+
+
+## Going deeper:
+### getObject:
+
+`getObject("http://PathToGet.com/value")` will perform a GET operation against that path.
+
+### postObject:
+
+`postObject("http://PathToPost.com/value", "JsonedValue")` will perform a POST operation against that path, the JsonedValue will be available through the request body.
+
+**Note**:
+
+As both GET/POST operations are async, once your server will finish processing the request and the application will recieve its reply, the `onResponseReceived` method (of the IAliveAgent interface) will be called with the results.
+
+## Use cases (ideas):
+* You can use this manager to sync settings information between your character and your server, i.e you can return certain value from your end-point that will indicate that the character needs to act in a certain way.
+
+* You can use this manager to implement a non-local database, save the progress of the user in your server.
+
+## Important Notes:
+* The `postObject` method allows you to send only one object in the request body, if you wish to send complicated objects, please use the built it `JSON.stringify` to make a JSON out of it first.
+
+* Both operations are possible only if the user is connected to the internet, so before you perform any operation please ensure that first (using the [Configuration manager](https://github.com/hay12396/ImAliveGuide/wiki/Configuration-Manager)).
