@@ -30,12 +30,14 @@ The [Awareness Manager](https://github.com/hay12396/SkeletonTemplate/blob/master
 
 ### getUserActivity:
 `getUserActivity` will result with the `onUserActivityStateReceived` method (of the IAliveAgent interface) being called, the user activity will be recieved as an object that implements the [IAliveUserActivity interface](https://github.com/hay12396/SkeletonTemplate/blob/master/CharacterTemplate/AliveClasses/IAliveUserActivity.ts).
-The state of the user activity can be IN_VEHICLE, ON_BICYCLE, ON_FOOT, STILL, TILTING, WALKING, RUNNING, UNKNOWN.
+
+The state of the user activity can be `IN_VEHICLE, ON_BICYCLE, ON_FOOT, STILL, TILTING, WALKING, RUNNING, UNKNOWN.`
 You will also receive what are the chances that this activity is true (by the getChance method of the IAliveUserActivity interface) 
 
 ### getWeather:
 `getWeather` will result with the `onWeatherReceived` method (of the IAliveAgent interface) being called, the weather will be recieved as an object that implements the [IAliveWeather interace](https://github.com/hay12396/SkeletonTemplate/blob/master/CharacterTemplate/AliveClasses/IAliveWeather.ts).
-The weather description can be CLEAR, CLOUDY, FOGGY, HAZY, ICY, RAINY, SNOWY, STORMY, WINDY, UNKNOWN.
+
+The weather description can be `CLEAR, CLOUDY, FOGGY, HAZY, ICY, RAINY, SNOWY, STORMY, WINDY, UNKNOWN`.
 
 ## Important Notes:
 * getLocation/getPlaces and getWeather only works when the phone is connected to the internet and the location services is on, so before you use this methods make sure that this conditions are met (you can use the configuration manager to check that).
