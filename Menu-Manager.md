@@ -5,7 +5,7 @@ interface IMenuManager {
 ```
 
 ## Responsibility
-The [MenuManager](https://github.com/hay12396/SkeletonTemplate/blob/master/SkeletonTemplate/AliveInterfaces/IMenuManager.ts)  responsibility is to change the `dynamic properties` of the views in the [character menu](https://github.com/hay12396/ImAliveGuide/wiki/The-Character-Menu).
+The [Menu Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/SkeletonTemplate/AliveInterfaces/IMenuManager.ts)  responsibility is to change the `dynamic properties` of the views in the [character menu](https://github.com/hay12396/ImAliveGuide/wiki/The-Character-Menu).
 
 ## Methods:
 1. `setProperty`: Allows you to set the value of a dynamic property.
