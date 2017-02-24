@@ -13,13 +13,13 @@ The following views are available:
 5. **TextBoxMenuItem**: a TextBox view, used to display text.
 6. **ProgressBarMenuItem**: a Progress bar view.
 
-This views are defined in the "onConfigureMenuItems" method.
+This views are defined in the `onConfigureMenuItems` method.
 Each view have two types of properties:
 
 1. **Static properties**: properties that can NOT be changed outside of the onConfigureMenuItems method, such as the initial x and y of the view in the grid, and its initial height and width.
 2. **Dynamic properties**: properties that can be changed at anytime, such as background color, text color etc..
 
-We configure the views using the [MenuBuilder object](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IMenuBuilder.ts) that is received during the "onConfigureMenuItems" method, and we can change dynamic properties of the views at any time using the [MenuManager](https://github.com/hay12396/CharacterTemplate/blob/master/CharacterTemplate/AliveInterfaces/IMenuManager.ts).
+We configure the views using the [Menu Builder object](https://github.com/hay12396/SkeletonTemplate/blob/master/SkeletonTemplate/AliveEnvironmentObjects/IMenuBuilder.ts) that is received during the "onConfigureMenuItems" method, and we can change dynamic properties of the views at any time using the [Menu Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/SkeletonTemplate/AliveInterfaces/IMenuManager.ts).
 
 For example, in order to add a predefined ButtonMenuItem object, we use:
 ```
@@ -32,7 +32,7 @@ The PictureMenuItem view is used to display a picture in the character menu, thi
 It is recommended to use this view as the top view in the menu, and to display your character cover (or any other nice image resource of your choice).
 Here is an example of how to define a PictureMenuItem:
 
-![MenuGrid-WithCover](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithCover.png)
+![MenuGrid-WithCover](https://github.com/hay12396/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithCover.png)
 ```
         let picture = new PictureMenuItem();
         picture.InitialX = 0;
@@ -52,14 +52,14 @@ In this example, we defined the PictureMenuItem to be the top view in the menu (
 
 **Notes**:
 
-1. We can set the PictureResourceName property to PictureMenuItem.UseCoverPicture or PictureMenuItem.UseProfilePicture in order to use the CoverPicture/ProfilePicture.
+1. We can set the PictureResourceName property to `PictureMenuItem.UseCoverPicture` or `PictureMenuItem.UseProfilePicture` in order to use the CoverPicture/ProfilePicture.
 2. We can set a .Gif image in the PictureMenuItem to allow animations in the menu.
 
 ### ButtonMenuItem:
 The ButtonMenuItem view is used as a usual button, it is recommended to use this view when you want to allow the user to communicate with your character.
 Here is an example of how to define a ButtonMenuItem:
 
-![MenuGrid-WithButton](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithButton.png)
+![MenuGrid-WithButton](https://github.com/hay12396/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithButton.png)
 ```
         let button = new ButtonMenuItem();
         button.InitialX = 0;
@@ -85,7 +85,7 @@ This view can be used to show things like Health bar, Mana/Stamina bar, progress
 
 Here is an example of how to define a ProgressBarMenuItem:
 
-![MenuGrid-WithProgressBar](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithProgressBar.png)
+![MenuGrid-WithProgressBar](https://github.com/hay12396/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithProgressBar.png)
 ```
         let progress = new ProgressBarMenuItem();
         progress.InitialX = 0;
@@ -111,7 +111,7 @@ This view can be used to allow the user to switch between binary states of your 
 
 Here is an example of how to define a CheckBoxMenuItem:
 
-![MenuGrid-WithCheckBox](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithCheckBox.png)
+![MenuGrid-WithCheckBox](https://github.com/hay12396/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithCheckBox.png)
 ```
         let checkBox = new CheckBoxMenuItem();
         checkBox.InitialX = 0;
@@ -137,7 +137,7 @@ The TextBoxMenuItem view is used to display text in your menu.
 
 Here is an example of how to define a TextBoxMenuItem:
 
-![MenuGrid-WithTextBox](https://github.com/hay12396/ImAliveGuide/blob/master/Images/MenuGrid-WithTextBox.png)
+![MenuGrid-WithTextBox](https://github.com/hay12396/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithTextBox.png)
 ```
         let textBox = new TextBoxMenuItem();
         textBox.InitialX = 0;
@@ -168,17 +168,21 @@ Here is an example of how to define the MenuHeader:
 ```
 
 ## Changing dynamic properties:
-In order to change dynamic properties outside of the "onConfigureMenuItems" method, we will need to use the MenuManager "setProperty" method.
+In order to change dynamic properties outside of the `onConfigureMenuItems` method, we will need to use the MenuManager "setProperty" method.
 Here is an example of how to change the TextColor of a predefined TextBoxMenuItem view with its Name property set to "textBox1":
 ```
         menuManager.setProperty("textBox1", "TextColor", "#555555");
 ```
-The "setProperty" method parameters are:
-(viewName, propertyName, newValue).
+The `setProperty` method parameters are:
+`(viewName, propertyName, newValue)`.
 
 ## Important Notes:
-* All of the views in the menu are clickable by the user, once a view is clicked, the "onMenuItemSelected" method (of the IAliveAgent interface) is called with the itemName parameter being the Unique name that you have set to your view during the initialization (in the "onConfigureMenuItems" method).
-* All of the values set to the different color properties of the views must be in the 6-HEX-RGB pattern: "#RRGGBB", failing to provide a color in the correct pattern will result that property to be set to a default color provided by the system.
+* All of the views in the menu are clickable by the user, once a view is clicked, the `onMenuItemSelected` method (of the IAliveAgent interface) is called with the itemName parameter being the Unique name that you have set to your view during the initialization (in the `onConfigureMenuItems` method).
+
+* All of the values set to the different color properties of the views must be in the 6-HEX-RGB pattern: `#RRGGBB`, failing to provide a color in the correct pattern will result that property to be set to a default color provided by the system.
+
 * Setting incorrect static values to a view will result in that the view will not be added to the Character Menu, i.e setting overlapping views, setting two or more views with the same Name property etc..
-* View name property can NOT be set to "menuheader", as this name is reserved to the MenuHeader.
-* menuBuilder.getMaxColumns() and menuBuilder.getMaxRows() can be used to get the MaxColums and MaxRows count of the character menu grid.
+
+* View name property can NOT be set to `menuheader`, as this name is reserved to the MenuHeader.
+
+* `menuBuilder.getMaxColumns()` and `menuBuilder.getMaxRows()` can be used to get the MaxColums and MaxRows count of the character menu grid.
