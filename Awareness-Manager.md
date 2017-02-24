@@ -41,4 +41,4 @@ The weather description can be `CLEAR, CLOUDY, FOGGY, HAZY, ICY, RAINY, SNOWY, S
 
 ## Important Notes:
 * `getLocation` ,`getPlaces` and `getWeather` only works when the phone is connected to the internet and the location services is on, so before you use this methods make sure that this conditions are met (you can use the configuration manager to check that).
-* Even if the location services are on, the user can choose to disable the permission of characters to use the location services, you can check whether or not it disabled by going through the disabled permissions in the onStart method (of the IAliveAgent interface) looking for the "LOCATION" string.
+* Even if the location services are on, the user can choose to disable the permission of characters to use the location services, you can check whether or not it disabled by going through the disabled permissions in the onStart method (of the IAliveAgent interface) looking for the `"LOCATION"` string.
