@@ -22,7 +22,7 @@ interface IConfigurationManager {
 ```
 
 ## Responsibility
-The [Configuration Manager](https://github.com/hay12396/PirateCharacter/blob/master/PirateCharacter/AliveInterfaces/IConfigurationManager.ts)  responsibility is to allow you to get important information about the system, such as the screen width and height, if the phone is connected to the internet, the system language etc..
+The [Configuration Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/SkeletonTemplate/AliveInterfaces/IConfigurationManager.ts)  responsibility is to allow you to get important information about the system, such as the screen width and height, if the phone is connected to the internet, the system language etc..
 
 ## Methods:
 1. `getScreenHeight`: Allows you to get the screen height.
