@@ -12,7 +12,7 @@ interface ICharacterManager {
 ```
 
 ## Responsibility
-The [Character Manager](https://github.com/hay12396/PirateCharacter/blob/master/PirateCharacter/AliveInterfaces/ICharacterManager.ts)  responsibility is to allow your character to get its current location on the screen, its current drawing rotation (degree) and to check whether or not it is being dragged by the user.
+The [Character Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/SkeletonTemplate/AliveInterfaces/ICharacterManager.ts)  responsibility is to allow your character to get its current location on the screen, its current drawing rotation (degree) and to check whether or not it is being dragged by the user.
 
 ## Methods:
 1. `getCurrentCharacterXPosition`: Allows you to get the x coordinate of your character on the screen.
