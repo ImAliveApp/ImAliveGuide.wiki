@@ -23,8 +23,8 @@ es.
 
 A character is composed of two parts:
 
-1. **The character code:** the character code is a code written in Javascript that communicate with the character virtual environment.
+1. **The character code:** the character code is a code written in Javascript that communicates with the character virtual environment.
 
-2. **Resources:** every character can (and should) have its own resources, that is images and sound files that he can use while running.
+2. **Resources:** every character can (and should) have its own resources, that is image and sound files that he can use while he is active.
 
-For example, while running, the character can choose to display an image to the user, or to play a sound from his resources.
+For example, the character can choose to display an image to the user, or to play a sound from his resources.
