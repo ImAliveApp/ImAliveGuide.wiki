@@ -9,7 +9,7 @@ interface ICalendarManager {
 ```
 
 ## Responsibility
-The [Calendar Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/CharacterTemplate/AliveInterfaces/ICalendarManager.ts)  responsibility is to allow your character to query for the events that the user have in its calendar in the current week.
+The [Calendar Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/SkeletonTemplate/AliveInterfaces/ICalendarManager.ts)  responsibility is to allow your character to query for the events that the user have in its calendar in the current week.
 
 ## Methods:
 1. `getWeeklyEvents`: Allows you to get the list of events that the user has on its calendar for the current week.
