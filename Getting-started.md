@@ -17,6 +17,7 @@ The system is composed of two parts:
 
 1. **The Frontend:** the frontend is responsible for creating your characters (using our website) and displaying all of the available characters in the system (both in the website and the app).
 Once you choose a character that you like, the frontend also responsible of running the character and its environment.
+
 For more information about the character environment [click here](http://www.google.com).
 
 2. **Backend server:** the backend server is responsible of handling all of the requests from the frontend and keeping the characters fil
