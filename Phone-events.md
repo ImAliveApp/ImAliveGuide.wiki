@@ -48,7 +48,7 @@ here is the list of all the available phone events, with a brief explanation abo
 
 * `GTALK_CONNECTED`: Indicates that a GTalk connection has been established.
 
-* `GTALK_DISCONNECTED`: Indicates that A GTalk connection has been disconnected.
+* `GTALK_DISCONNECTED`: Indicates that a GTalk connection has been disconnected.
 
 * `INPUT_METHOD_CHANGED`: Indicates that an input method has been changed.
 
