@@ -1,7 +1,3 @@
-***
-> **For the video guide, please [click here](www.google.com)**
-
-***
 ```
 interface IMenuManager {
     setProperty(viewName: string, property: string, value: string): void;
