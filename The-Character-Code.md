@@ -64,5 +64,5 @@ The methods in this interface are called in this order by the environment:
 
 * `ActionManager.vibrate` method can be used only once a minute.
 
-## Code Samples:
-Take a look at our [code samples](https://github.com/hay12396/ImAliveGuide/wiki/Code-Examples) if you wish to see how everything works in practice.
+## Code Examples:
+Take a look at our [code examples](https://github.com/hay12396/ImAliveGuide/wiki/Code-Examples) if you wish to see how everything works in practice.
