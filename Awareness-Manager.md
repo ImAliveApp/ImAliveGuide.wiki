@@ -1,8 +1,3 @@
-***
-> **For the video guide, please [click here](www.google.com)**
-
-***
-```
 interface IAwarenessManager {
     getHeadsetState(): void;
     getLocation(): void;
