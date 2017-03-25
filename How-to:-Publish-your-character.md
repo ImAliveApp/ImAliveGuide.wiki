@@ -1,5 +1,5 @@
 ***
-> **For the video guide, please [click here](www.google.com)**
+> **For the video guide, please [click here](https://www.youtube.com/edit?o=U&video_id=D_eWhkB2ITw)**
 
 ***
 
