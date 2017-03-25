@@ -1,4 +1,4 @@
-# Quick start:
+## Quick start:
 The following short video series will take you through all the steps of creating, configuring and publishing a character:
 1. [Creating a character](https://youtu.be/bzD_JyIDuSI)
 2. [Character first steps](https://youtu.be/D_eWhkB2ITw)
@@ -7,7 +7,7 @@ The following short video series will take you through all the steps of creating
 5. [Publish your script](https://youtu.be/kP7jiLqkhh0)
 6. [Script templates](https://youtu.be/1quXswoq6OM)
 
-# In Depth:
+## In Depth:
 ### [Getting Started](https://github.com/hay12396/ImAliveGuide/wiki/Getting-started)
 ### [The Character Code](https://github.com/hay12396/ImAliveGuide/wiki/The-Character-Code)
 * [Managers](https://github.com/hay12396/ImAliveGuide/wiki/Managers)
