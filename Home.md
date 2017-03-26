@@ -4,8 +4,8 @@ The following short video series will take you through all the steps of creating
 2. [Character first steps](https://youtu.be/D_eWhkB2ITw)
 3. [Assets managment](https://youtu.be/UJ3AGZs-1-Y)
 4. [Categories and phone events](https://youtu.be/SByJnkZn4gI)
-5. [Publish your script](https://youtu.be/kP7jiLqkhh0)
-6. [Script templates](https://youtu.be/1quXswoq6OM)
+5. [Script templates](https://youtu.be/1quXswoq6OM)
+6. [Publish your script](https://youtu.be/kP7jiLqkhh0)
 
 ## In Depth:
 ### [Getting Started](https://github.com/hay12396/ImAliveGuide/wiki/Getting-started)
