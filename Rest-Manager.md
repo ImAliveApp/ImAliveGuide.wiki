@@ -1,5 +1,6 @@
 ```
 interface IRestManager {
+    verifyUserIdentity(): void;
     postObject(path: string, json: string): void;
     getObject(path: string): void;
 }
@@ -9,11 +10,17 @@ interface IRestManager {
 The [Rest Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/SkeletonTemplate/AliveInterfaces/IRestManager.ts)  responsibility is to perform GET/POST operations against your server.
 
 ## Methods:
-1. `getObject`: Performs a GET operation against your server.
-2. `postObject`: Performs a POST operation against your server.
+1. `verifyUserIdentity`: Starts the user verification process in our servers.
+2. `getObject`: Performs a GET operation against your server.
+3. `postObject`: Performs a POST operation against your server.
 
 
 ## Going deeper:
+
+### verifyUserIdentity:
+
+`verifyUserIdentity()` will start the user verification process in our servers, this will allow character creators to verify the identity of the user that is running their character and sync him to the correct data in their servers.
+
 ### getObject:
 
 `getObject("http://PathToGet.com/value")` will perform a GET operation against that path.
