@@ -19,7 +19,7 @@ The [Rest Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/Skel
 
 ### verifyUserIdentity:
 
-`verifyUserIdentity()` will start the user verification process in our servers, this will allow character creators to verify the identity of the user that is running their character and sync him to the correct data in their servers.
+`verifyUserIdentity()` this is an async method, it will start the user verification process in our servers, this will allow character creators to verify the identity of the user that is running their character and sync him to the correct data in their servers.
 
 ### getObject:
 
