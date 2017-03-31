@@ -1,4 +1,4 @@
-```
+```javascript
 interface IResourceManager {
     getResourceByName(resourceName: string): IAliveResource;
     getAllResourceCategories(): string[];
