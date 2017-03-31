@@ -9,7 +9,7 @@ For example,
 The environment that the application provides is composed of many sub-domains, where each sub-domain has its own role, for example, we have a local databse sub-domain that its role is to allow characters to save information locally.
 A manager is an object that controlls a sub-domain, through this object we can perform actions and obtain information that is related to that sub-domain.
 
-```
+```javascript
 interface IDatabaseManager {
     saveObject(key: string, value: string): boolean;
     isObjectExist(key: string): boolean;
