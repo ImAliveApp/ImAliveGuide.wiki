@@ -1,4 +1,4 @@
-```
+```javascript
 interface IAwarenessManager {
     getHeadsetState(): void;
     getLocation(): void;
