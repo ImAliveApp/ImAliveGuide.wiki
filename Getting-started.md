@@ -1,14 +1,13 @@
 ## Prerequisites:
 * [ImAlive Application](http://www.google.com)
-* [Visual Studio](https://www.visualstudio.com/)
+* [Visual Studio](https://www.microsoft.com/en-us/download/details.aspx?id=48146/)
 * [Typescript](https://www.microsoft.com/en-us/download/details.aspx?id=48593)
-* [Code template](https://github.com/hay12396/CharacterTemplate)
-* An Android phone (for testing purposes)
+* [Code template](https://github.com/hay12396/SkeletonTemplate)
 
 ### Installation:
-1. Download and install any version of visual studio.
-2. Download and install Typescript.
-3. Download a code template.
+1. Download and install visual studio 2015 ([Community Edition](https://www.microsoft.com/en-us/download/details.aspx?id=48146/)).
+2. Download and install Typescript ([Typescript for 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48593))
+3. Download a [Script template](https://github.com/ImAliveApp/ImAliveGuide/wiki/Script-Examples).
 
 The code template is just a normal Visual studio Typescript project, so once you have everything install, you can run the template using Visual studio.
 
