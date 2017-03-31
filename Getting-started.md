@@ -2,14 +2,14 @@
 * [ImAlive Application](http://www.google.com)
 * [Visual Studio](https://www.microsoft.com/en-us/download/details.aspx?id=48146/)
 * [Typescript](https://www.microsoft.com/en-us/download/details.aspx?id=48593)
-* [Code template](https://github.com/hay12396/SkeletonTemplate)
+* [Script template](https://github.com/hay12396/SkeletonTemplate)
 
 ### Installation:
 1. Download and install visual studio 2015 ([Community Edition](https://www.microsoft.com/en-us/download/details.aspx?id=48146/)).
 2. Download and install Typescript ([Typescript for 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48593))
 3. Download a [Script template](https://github.com/ImAliveApp/ImAliveGuide/wiki/Script-Examples).
 
-The code template is just a normal Visual studio Typescript project, so once you have everything install, you can run the template using Visual studio.
+The script template is just a normal Visual studio Typescript project, so once you have everything install, you can run the template using Visual studio.
 
 ### Architecture
 The system is composed of two parts:
@@ -22,7 +22,7 @@ es.
 
 A character is composed of two parts:
 
-1. **The character code:** the character code is a code written in Javascript that communicates with the character virtual environment.
+1. **The character script:** the character script is a script written in Javascript that communicates with the character virtual environment.
 
 2. **Resources:** every character can (and should) have its own resources, that is image and sound files that he can use while he is active.
 
