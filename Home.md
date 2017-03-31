@@ -13,7 +13,7 @@ The following short video series will take you through all the steps of creating
 * [Managers](https://github.com/hay12396/ImAliveGuide/wiki/Managers)
 * [The Character Menu](https://github.com/hay12396/ImAliveGuide/wiki/The-Character-Menu)
 * [Phone events](https://github.com/hay12396/ImAliveGuide/wiki/Phone-events)
-* [Code Examples](https://github.com/hay12396/ImAliveGuide/wiki/Code-Examples)
+* [Script Examples](https://github.com/hay12396/ImAliveGuide/wiki/Code-Examples)
 
 ### [Resources](https://github.com/hay12396/ImAliveGuide/wiki/Resources)
 ### [How to](https://github.com/hay12396/ImAliveGuide/wiki/How-to)
