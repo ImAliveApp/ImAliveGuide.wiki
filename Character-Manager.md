@@ -1,4 +1,4 @@
-```
+```javascript
 interface ICharacterManager {
     getCurrentCharacterXPosition(): number;
     getCurrentCharacterYPosition(): number;
