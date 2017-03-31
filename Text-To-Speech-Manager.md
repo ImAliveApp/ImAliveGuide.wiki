@@ -1,4 +1,4 @@
-```
+```javascript
 interface ITextToSpeechManager {
     setLanguage(language: string): void;
     say(textToSay: string): void;
