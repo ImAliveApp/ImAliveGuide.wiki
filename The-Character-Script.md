@@ -1,5 +1,5 @@
-The code of the character is written in Javascript, and its purpose is to communicate with the environment that the application provides.
-Once the character code is initialized, it receives objects from the environment and he can use this objects to communicate back and forth with the environment.
+The script of the character is written in Javascript, and its purpose is to communicate with the environment that the application provides.
+Once the character script is initialized, it receives objects from the environment and he can use this objects to communicate back and forth with the environment.
 
 ## Interface System:
 Every object in the environment is represented by an interface where the interface tells us what actions can we take with that object.
@@ -34,7 +34,7 @@ There are 11 managers provided by the environment:
 11. **[TextToSpeechManager](https://github.com/hay12396/ImAliveGuide/wiki/Text-To-Speech-Manager)**: Allows you to trasform text output into real sound (using the default text to speech engine in the phone).
 
 ## Life Cycle:
-Every character code implements the [IAliveAgent](https://github.com/hay12396/SkeletonTemplate/blob/master/SkeletonTemplate/AliveInterfaces/IAliveAgent.ts) interface, that interface is used during the lifecycle of the environment, and when [certain events](https://github.com/hay12396/ImAliveGuide/wiki/Phone-events) happens on the phone.
+Every character script implements the [IAliveAgent](https://github.com/hay12396/SkeletonTemplate/blob/master/SkeletonTemplate/AliveInterfaces/IAliveAgent.ts) interface, that interface is used during the lifecycle of the environment, and when [certain events](https://github.com/hay12396/ImAliveGuide/wiki/Phone-events) happens on the phone.
 
 The methods in this interface are called in this order by the environment:
 ![Lifecycle](https://github.com/hay12396/ImAliveGuide/blob/master/Images/methods-lifecycle.png)
@@ -64,5 +64,5 @@ The methods in this interface are called in this order by the environment:
 
 * `ActionManager.vibrate` method can be used only once a minute.
 
-## Code Examples:
-Take a look at our [code examples](https://github.com/hay12396/ImAliveGuide/wiki/Code-Examples) if you wish to see how everything works in practice.
+## script Examples:
+Take a look at our [script examples](https://github.com/hay12396/ImAliveGuide/wiki/script-Examples) if you wish to see how everything works in practice.
