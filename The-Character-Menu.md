@@ -22,7 +22,7 @@ Each view have two types of properties:
 We configure the views using the [Menu Builder object](https://github.com/hay12396/SkeletonTemplate/blob/master/SkeletonTemplate/AliveEnvironmentObjects/IMenuBuilder.ts) that is received during the "onConfigureMenuItems" method, and we can change dynamic properties of the views at any time using the [Menu Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/SkeletonTemplate/AliveInterfaces/IMenuManager.ts).
 
 For example, in order to add a predefined ButtonMenuItem object, we use:
-```
+```javascript
         menuBuilder.createButton(button);
 ```
 
@@ -33,7 +33,7 @@ It is recommended to use this view as the top view in the menu, and to display y
 Here is an example of how to define a PictureMenuItem:
 
 ![MenuGrid-WithCover](https://github.com/hay12396/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithCover.png)
-```
+```javascript
         let picture = new PictureMenuItem();
         picture.InitialX = 0;
         picture.InitialY = 0;
@@ -60,7 +60,7 @@ The ButtonMenuItem view is used as a usual button, it is recommended to use this
 Here is an example of how to define a ButtonMenuItem:
 
 ![MenuGrid-WithButton](https://github.com/hay12396/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithButton.png)
-```
+```javascript
         let button = new ButtonMenuItem();
         button.InitialX = 0;
         button.InitialY = 0;
@@ -86,7 +86,7 @@ This view can be used to show things like Health bar, Mana/Stamina bar, progress
 Here is an example of how to define a ProgressBarMenuItem:
 
 ![MenuGrid-WithProgressBar](https://github.com/hay12396/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithProgressBar.png)
-```
+```javascript
         let progress = new ProgressBarMenuItem();
         progress.InitialX = 0;
         progress.InitialY = 0;
@@ -112,7 +112,7 @@ This view can be used to allow the user to switch between binary states of your 
 Here is an example of how to define a CheckBoxMenuItem:
 
 ![MenuGrid-WithCheckBox](https://github.com/hay12396/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithCheckBox.png)
-```
+```javascript
         let checkBox = new CheckBoxMenuItem();
         checkBox.InitialX = 0;
         checkBox.InitialY = 0;
@@ -138,7 +138,7 @@ The TextBoxMenuItem view is used to display text in your menu.
 Here is an example of how to define a TextBoxMenuItem:
 
 ![MenuGrid-WithTextBox](https://github.com/hay12396/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithTextBox.png)
-```
+```javascript
         let textBox = new TextBoxMenuItem();
         textBox.InitialX = 0;
         textBox.InitialY = 0;
@@ -161,7 +161,7 @@ In this example, we placed the TextBoxMenuItem at (0,0) up to (2,1).
 This view is available in every character menu, it holds a cancel button (which turns off the character) and a minimize button (which minimizes the character menu).
 
 Here is an example of how to define the MenuHeader:
-```
+```javascript
         let menuHeader = new MenuHeader();
         menuHeader.TextColor = "#ffffff";
         menuHeader.BackgroundColor = "#000000";
@@ -170,7 +170,7 @@ Here is an example of how to define the MenuHeader:
 ## Changing dynamic properties:
 In order to change dynamic properties outside of the `onConfigureMenuItems` method, we will need to use the MenuManager "setProperty" method.
 Here is an example of how to change the TextColor of a predefined TextBoxMenuItem view with its Name property set to "textBox1":
-```
+```javascript
         menuManager.setProperty("textBox1", "TextColor", "#555555");
 ```
 The `setProperty` method parameters are:
