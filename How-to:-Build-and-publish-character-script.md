@@ -1,6 +1,6 @@
 
 ***
-> **For the video guide, please [click here](https://youtu.be/kP7jiLqkhh0)**
+> **For the video guide, please [click here](https://youtu.be/Ca21dIDpa0g)**
 
 ***
 
