@@ -8,9 +8,9 @@ Once you are done writing the script, you need to build the project and link the
 
 1. **Build the project**: in your character project (in visual studio), click "Build" button at the top of the page, and select the "Build solution" option.
 
-2. **Locate your code**: Go to the project directory, and look for the "minified" sub-directory, inside you will find a file called "bundled" (might also be "bundled.js")
+2. **Locate your script**: Go to the project directory, and look for the "minified" sub-directory, inside you will find a file called "bundled" (might also be "bundled.js")
 
-3. **Upload your code**: Go to the page of your character in the website, click the "Change Code" button at the left-top of the page, select your code and click "Save".
+3. **Upload your script**: Go to the page of your character in the website, click the "Change Code" button at the left-top of the page, select your code and click "Save".
 
 Thats it! your code is now linked to your character, users that will download/update your character will have the new code now.
 
