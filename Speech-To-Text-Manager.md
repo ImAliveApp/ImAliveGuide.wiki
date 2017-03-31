@@ -1,4 +1,4 @@
-```
+```javascript
 interface ISpeechToTextManager {
     isSpeechRecognitionAvailable(): boolean;
     startSpeechRecognition(): void;
