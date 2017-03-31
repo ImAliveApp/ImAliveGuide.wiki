@@ -1,4 +1,4 @@
-```
+```javascript
 interface IActionManager {
     showMessage(message: string): void;
     playSound(resourceName: string): void;
