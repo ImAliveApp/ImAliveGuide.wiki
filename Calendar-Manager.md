@@ -1,4 +1,4 @@
-```
+```javascript
 interface ICalendarManager {
     getWeeklyEvents(): ICalendarEvent[];
 }
