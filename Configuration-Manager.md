@@ -1,4 +1,4 @@
-```
+```javascript
 interface IConfigurationManager {
     getScreenHeight(): number;
     getScreenWidth(): number;
