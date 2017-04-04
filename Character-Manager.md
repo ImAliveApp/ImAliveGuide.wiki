@@ -22,6 +22,8 @@ The [Character Manager](https://github.com/hay12396/SkeletonTemplate/blob/master
 * `isCharacterBeingDragged` can be used to change the currently image resource of your character to an animated image of your character being dragged.
 
 ## Important Notes:
+* Note that The `TOP-LEFT` corner of the phone is the `(0,0)` coordinate of the screen, going right will increment the x coordinate, going down will increment the y coordinate.
+
 * Both `getCurrentCharacterXPosition` and `getCurrentCharacterYPosition` methods returns the coordinates in pixels, you can use the configurationManagers `getScreenHeight` and `getScreenWidth` methods to know how near you to the screen borders.
 
 * isCharacterBeingDragged returns true or false depending on whether or not your character (currently displayed image resource) is being dragged by the user, because the character image may get in the way of the user, it is impossible to deny the user from moving your character.
