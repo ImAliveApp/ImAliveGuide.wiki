@@ -28,7 +28,9 @@ You will than need to:
 
 2. Send this token and the id of your character from your server to the `VerifyUserIdentityToken` endpoint in our servers.
 
-`example: https://link.com/api/VerifyUserIdentityToken/[CHARACTER ID HERE]` + the token in the body of the message.
+**Example:** 
+
+`https://link.com/api/VerifyUserIdentityToken/[CHARACTER ID HERE]` + the token in the body of the message.
 
 **Note:** 
 
