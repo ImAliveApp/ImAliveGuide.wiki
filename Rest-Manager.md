@@ -21,6 +21,18 @@ The [Rest Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/Skel
 
 `verifyUserIdentity()` this is an async method, it will start the user verification process in our servers, this will allow character creators to verify the identity of the user that is running their character and sync him to the correct data in their servers.
 
+Once this method is called, you will receive a token via the `onResponseReceive` method of the [IAliveAgent interface](www.google.com).
+
+You will than need to:
+1. Send this token to your server (using `postObject()`).
+
+2. Send this token and the id of your character from your server to the `VerifyUserIdentityToken` endpoint in our servers.
+Where:
+The characterId should be included as a route parameter.
+The token should be included in the message body.
+
+**Note:** Please verify that the phone is connected to the internet before calling this method, you can do so by calling the`configurationManager.isInternetConnected()` method.
+
 ### getObject:
 
 `getObject("http://PathToGet.com/value")` will perform a GET operation against that path.
