@@ -28,10 +28,11 @@ You will than need to:
 
 2. Send this token and the id of your character from your server to the `VerifyUserIdentityToken` endpoint in our servers.
 
-**Where:**
-The characterId should be included as a route parameter and the token should be included in the message body.
+`example: https://link.com/api/VerifyUserIdentityToken/[CHARACTER ID HERE]` + the token in the body of the message.
 
-**Note:** Please verify that the phone is connected to the internet before calling this method, you can do so by calling the`configurationManager.isInternetConnected()` method.
+**Note:** 
+
+Please verify that the phone is connected to the internet before calling this method, you can do so by calling the`configurationManager.isInternetConnected()` method.
 
 ### getObject:
 
