@@ -21,6 +21,6 @@ There are 11 managers provided by the environment:
 6. **[DatabaseManager](https://github.com/hay12396/ImAliveGuide/wiki/Database-Manager)**: Allows you to save and retrieve information locally.
 7. **[MenuManager](https://github.com/hay12396/ImAliveGuide/wiki/Menu-Manager)**: Allows you to set/change properties of views in your character menu dynamically.
 8. **[ResourceManager](https://github.com/hay12396/ImAliveGuide/wiki/Resource-Manager)**: Allows you to query information about your character resources.
-9. **[RestManager](https://github.com/hay12396/ImAliveGuide/wiki/Rest-Manager)**: Allows you to perform GET/POST operations against your online backend.
+9. **[RestManager](https://github.com/hay12396/ImAliveGuide/wiki/Rest-Manager)**: Allows you to perform GET/POST operations against your online backend, and to verify the identity of the user.
 10. **[SpeechToTextManager](https://github.com/hay12396/ImAliveGuide/wiki/Speech-To-Text-Manager)**: Allows you to transform speech input from the user into text that you can work with.
 11. **[TextToSpeechManager](https://github.com/hay12396/ImAliveGuide/wiki/Text-To-Speech-Manager)**: Allows you to trasform text output into real sound (using the default text to speech engine in the phone).
