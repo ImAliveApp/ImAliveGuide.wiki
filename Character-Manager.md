@@ -4,6 +4,7 @@ interface ICharacterManager {
     getCurrentCharacterYPosition(): number;
     isCharacterBeingDragged(): boolean;
     getCurrentDrawingRotation(): number;
+    getBoundingBox(): IRectangle;
 };
 ```
 
@@ -15,6 +16,7 @@ The [Character Manager](https://github.com/hay12396/SkeletonTemplate/blob/master
 2. `getCurrentCharacterYPosition`: Allows you to get the Y coordinate of your character on the screen.
 3. `isCharacterBeingDragged`: Allows you to check whether or not the user is currently dragging your character.
 4. `getCurrentDrawingRotation`: Allows you to get the current rotation degree of your character.
+5. `getBoundingBox`: Allows you to get the current top,left,right,bottom on-screen positions of your character.
 
 ## Use cases (ideas):
 * `getCurrentCharacterXPosition` and `getCurrentCharacterYPosition` methods can be used to check where are you on the screen, this information can be used for alot of things, such as implementing a gravity for your character (check if the character Y position is not at the bottom on the screen).
