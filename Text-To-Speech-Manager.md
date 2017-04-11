@@ -20,8 +20,8 @@ The [Text To Speech manager](https://github.com/hay12396/SkeletonTemplate/blob/m
 ## Methods:
 1. `setLanguage`: Set the language of the TTS engine, this method accepts languages in the [ISO 639-2](https://www.loc.gov/standards/iso639-2/php/code_list.php) format, once a language is set, the system will do it's best to set a voice of that language aswell.
 2. `say`: Starting the TTS engine, this method accepts a string message to say.
-3. `setPitch`: Sets the pitch level of the TTS.
-4. `setSpeechRate`: Sets the speech rate of the TTS.
+3. `setPitch`: Sets the pitch level of the TTS, 1.0 is the normal pitch, lower values lower the tone of the synthesized voice, greater values increase it.
+4. `setSpeechRate`: Sets the speech rate of the TTS, 1.0 is the normal speech rate, lower values slow down the speech (0.5 is half the normal speech rate), greater values accelerate it (2.0 is twice the normal speech rate).
 5. `setVoice`: Sets the voice of the TTS (from pre-defined voices on the user phone).
 6. `stopSpeaking`: Stops the TTS current speaking session.
 7. `getMaxSpeechInputLength`: Get the maximum message length that the TTS engine can say.
