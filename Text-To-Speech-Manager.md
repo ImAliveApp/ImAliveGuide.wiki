@@ -51,3 +51,6 @@ The [Text To Speech manager](https://github.com/hay12396/SkeletonTemplate/blob/m
 * Attempting to use `say` with a message that its length is greater than the `getMaxSpeechInputLength` will result with the system denying the request.
 
 * Attempting to use the TTS engine in a phone that doesn't have TTS available will result with the system denying the request, so make sure that the TTS engine is available (using the `isAvailable` method) before using it.
+
+## References:
+Click [here](https://developer.android.com/reference/android/speech/tts/TextToSpeech.html) for more information.
