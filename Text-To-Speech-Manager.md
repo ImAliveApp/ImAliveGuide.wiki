@@ -18,7 +18,7 @@ interface ITextToSpeechManager {
 The [Text To Speech manager](https://github.com/hay12396/SkeletonTemplate/blob/master/SkeletonTemplate/AliveInterfaces/ITextToSpeechManager.ts)  responsibility is to allow your character to literally speak to the user, by transforming premade text of your character to voice.
 
 ## Methods:
-1. `setLanguage`: Set the language of the TTS engine, this method accepts languages in the [ISO 639-2](https://www.loc.gov/standards/iso639-2/php/code_list.php) form.
+1. `setLanguage`: Set the language of the TTS engine, this method accepts languages in the [ISO 639-2](https://www.loc.gov/standards/iso639-2/php/code_list.php) format, once a language is set, the system will do it's best to set a voice of that language aswell.
 2. `say`: Starting the TTS engine, this method accepts a string message to say.
 3. `setPitch`: Sets the pitch level of the TTS.
 4. `setSpeechRate`: Sets the speech rate of the TTS.
@@ -46,7 +46,7 @@ The [Text To Speech manager](https://github.com/hay12396/SkeletonTemplate/blob/m
 * You should manipulate the TTS voice (using the `setPitch` and `setSpeechRate` methods) to create a more unique experience to the user.
 
 ## Important Notes:
-* Attempting to set a language in an incorrect form will result with the system denying the request.
+* Attempting to set a language in an incorrect format will result with the system denying the request.
 
 * Attempting to use `say` with a message that its length is greater than the `getMaxSpeechInputLength` will result with the system denying the request.
 
