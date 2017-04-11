@@ -2,7 +2,7 @@
 interface IActionManager {
     showMessage(message: string, hexTextColor: string, hexBackgroundColor: string, duration: number): void;
     showSystemMessage(message: string);
-    playSound(resourceName: string): void;
+    playSound(resourceName: string, loop: boolean): void;
     stopSound(): void;
     move(x: number, y: number, duration: number): void;
     animateAlpha(toAlpha: number, duration: number): void;
@@ -20,7 +20,7 @@ The [Action Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/Sk
 ## Methods:
 1. `showMessage`: Allows your character to display a bubble message, it accepts the message that you wish to display, the color of the text and the bubble background and the duration to display.
 2. `showSystemMessage`: Allows you to display a system toast message on the screen, it accepts the message that you wish to display.
-3. `playSound`: Allows you to activate a sound resource, it accepts the name of the sound that you wish to activate.
+3. `playSound`: Allows you to activate a sound resource, it accepts the name of the sound that you wish to activate and a boolean that indicates if to play that sound in a loop.
 4. `stopSound`: Allows you to stop playing the sound that you had just activated.
 5. `move`: Allows you to move the image resource that you draw on the screen to a new position, it accepts X,Y that indicates how much you wish to move in the X and Y axis and the duration (how long would you like the animation it to take).
 6. `animateAlpha`: Allows you to change the alpha (A.K.A opacity) of the image resource that you draw to the screen, it accepts a float value (0-1) of your goal alpha and the duration (how long would you like the animation it to take).
@@ -43,7 +43,7 @@ The text color of the message will be black ( #000000 ) and the background color
 
 ### playSound:
 
-`playSound("mySound.mp3")` will play the sound resource "mySound.mp3"
+`playSound("mySound.mp3", true)` will play the sound resource "mySound.mp3" in an infinite loop.
 
 ### move:
 
