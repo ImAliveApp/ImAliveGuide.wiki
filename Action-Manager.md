@@ -75,7 +75,7 @@ The text color of the message will be black ( #000000 ) and the background color
 * You can use the `vibrate` method to prompt a certain feel in the user, such as if your character is angry you can vibrate the device to represent that better.
 
 ## Important Notes:
-* To prevent spam, `showMessage` method can be used once every 10 seconds and vibrate method can be used once every 1 minute.
+* To prevent spam, `showMessage` method can be used once every 5 seconds and vibrate method can be used once every 3 seconds.
 
 * Trying to play a sound when there is already a sound playing will result in the system denying the request, so in order to play a new sound, you must stop the old one (using the `stopSound`) method.
 
