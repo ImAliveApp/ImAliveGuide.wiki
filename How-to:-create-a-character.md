@@ -1,7 +1,7 @@
 
 ***
 
-> For the video guide, please [click here](https://youtu.be/bzD_JyIDuSI)
+> For the video guide, please [click here](https://youtu.be/9kakdCOXlTY)
 
 ***
 
