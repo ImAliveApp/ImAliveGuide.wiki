@@ -1,5 +1,5 @@
 ***
-> **For the video guide, please [click here](https://youtu.be/D_eWhkB2ITw)**
+> **For the video guide of how to build your script, please [click here](https://youtu.be/PUvFkFpDUiQ)**
 
 ***
 
