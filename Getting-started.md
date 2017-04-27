@@ -5,7 +5,9 @@
 
 ### Installation:
 1. Download and install visual studio 2017 ([Community Edition](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15)).
-2. Download a [Script template](https://github.com/ImAliveApp/ImAliveGuide/wiki/Script-Examples).
+2. Select Typescript in the installation process:
+![select typescript](https://github.com/ImAliveApp/ImAliveGuide/blob/master/Images/select_typescript.gif)
+3. Download a [Script template](https://github.com/ImAliveApp/ImAliveGuide/wiki/Script-Examples).
 
 The script template is just a normal Visual studio Typescript project, so once you have everything install, you can run the template using Visual studio.
 
@@ -15,8 +17,7 @@ The system is composed of two parts:
 1. **The Frontend:** the frontend is responsible for creating your characters (using our website) and displaying all of the available characters in the system (both in the website and the app).
 Once you choose a character that you like, the frontend also responsible of running the character and its environment, for more information about the character environment [click here](http://www.google.com).
 
-2. **Backend server:** the backend server is responsible of handling all of the requests from the frontend and keeping the characters fil
-es.
+2. **Backend server:** the backend server is responsible of handling all of the requests from the frontend and keeping the characters files.
 
 A character is composed of two parts:
 
