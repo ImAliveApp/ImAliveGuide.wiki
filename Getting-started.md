@@ -5,7 +5,7 @@
 * [Script template](https://github.com/hay12396/SkeletonTemplate)
 
 ### Installation:
-1. Download and install visual studio 2015 ([Community Edition](https://www.microsoft.com/en-us/download/details.aspx?id=48146/)).
+1. Download and install visual studio 2015 ([Community Edition](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15)).
 2. Download and install Typescript ([Typescript for 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48593))
 3. Download a [Script template](https://github.com/ImAliveApp/ImAliveGuide/wiki/Script-Examples).
 
