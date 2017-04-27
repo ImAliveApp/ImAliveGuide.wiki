@@ -6,7 +6,7 @@
 ### Installation:
 1. Download and install visual studio 2017 ([Community Edition](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15)).
 2. Select Typescript in the installation process:
-![select typescript](https://github.com/ImAliveApp/ImAliveGuide/blob/master/Images/select_typescript.gif)
+![select typescript](https://github.com/ImAliveApp/ImAliveGuide/blob/master/Images/typescript_install.gif)
 3. Download a [Script template](https://github.com/ImAliveApp/ImAliveGuide/wiki/Script-Examples).
 
 The script template is just a normal Visual studio Typescript project, so once you have everything install, you can run the template using Visual studio.
