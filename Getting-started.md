@@ -1,13 +1,11 @@
 ## Prerequisites:
 * [ImAlive Application](http://www.google.com)
-* [Visual Studio](https://www.microsoft.com/en-us/download/details.aspx?id=48146/)
-* [Typescript](https://www.microsoft.com/en-us/download/details.aspx?id=48593)
+* [Visual Studio](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15)
 * [Script template](https://github.com/hay12396/SkeletonTemplate)
 
 ### Installation:
-1. Download and install visual studio 2015 ([Community Edition](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15)).
-2. Download and install Typescript ([Typescript for 2015](https://www.microsoft.com/en-us/download/details.aspx?id=48593))
-3. Download a [Script template](https://github.com/ImAliveApp/ImAliveGuide/wiki/Script-Examples).
+1. Download and install visual studio 2017 ([Community Edition](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15)).
+2. Download a [Script template](https://github.com/ImAliveApp/ImAliveGuide/wiki/Script-Examples).
 
 The script template is just a normal Visual studio Typescript project, so once you have everything install, you can run the template using Visual studio.
 
