@@ -9,7 +9,7 @@ The following short video series will take you through all the steps of creating
 
 ## In Depth:
 ### [Getting Started](https://github.com/hay12396/ImAliveGuide/wiki/Getting-started)
-### [The Character Code](https://github.com/hay12396/ImAliveGuide/wiki/The-Character-Code)
+### [The Character Script](https://github.com/ImAliveApp/ImAliveGuide/wiki/The-Character-script)
 * [Managers](https://github.com/hay12396/ImAliveGuide/wiki/Managers)
 * [The Character Menu](https://github.com/hay12396/ImAliveGuide/wiki/The-Character-Menu)
 * [Phone events](https://github.com/hay12396/ImAliveGuide/wiki/Phone-events)
