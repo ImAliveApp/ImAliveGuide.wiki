@@ -1,5 +1,5 @@
 ***
-> **For the video guide of how to build your script, please [click here](https://youtu.be/PUvFkFpDUiQ)**
+> **For the video guide of how to publish your character, please [click here](https://youtu.be/M-h4qE4alcU)**
 
 ***
 
