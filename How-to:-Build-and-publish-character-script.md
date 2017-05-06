@@ -1,7 +1,7 @@
 
 ***
-> **For the video guide, please [click here](https://youtu.be/Ca21dIDpa0g)**
-
+> **For the video guide of how to build the character script, please [click here](https://youtu.be/PUvFkFpDUiQ)**
+> **For the video guide of how to upload the character script, please [click here](https://youtu.be/M-h4qE4alcU)**
 ***
 
 Once you are done writing the script, you need to build the project and link the new script to your character, to do that, please follow this steps:
