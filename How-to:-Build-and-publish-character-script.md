@@ -1,6 +1,7 @@
 
 ***
 > **For the video guide of how to build the character script, please [click here](https://youtu.be/PUvFkFpDUiQ)**
+
 > **For the video guide of how to upload the character script, please [click here](https://youtu.be/M-h4qE4alcU)**
 ***
 
