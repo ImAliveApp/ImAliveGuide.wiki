@@ -21,29 +21,29 @@ For example, we have a Database Manager object that allow us to save and retriev
 
 There are 11 managers provided by the environment:
 
-1. **[ActionManager](https://github.com/hay12396/ImAliveGuide/wiki/Action-Manager)** Allows you to controls what the user see/hear/feel, it allows you to display a message or an image to the user screen, play a sound from your sound resources, vibrate the phone etc..
-2. **[AwarenessManager](https://github.com/hay12396/ImAliveGuide/wiki/Awareness-Manager)**: Allows your character to be aware of the real environment around the phone, it allows you to get information about the current user activity (running, resting etc..), weather, the location of the user and the places (i.e shops) that are near the current user location.
-3. **[CalendarManager](https://github.com/hay12396/ImAliveGuide/wiki/Calendar-Manager)**: Allows you to query for the upcoming events that the user have in this week from the default user calendar that is set in the phone.
-4. **[CharacterManager](https://github.com/hay12396/ImAliveGuide/wiki/Character-Manager)**: Allows you to get information about the state of your character on the screen (get its x,y coordinates, check if he is being dragged by the user, and get its current drawing rotation).
-5. **[ConfigurationManager](https://github.com/hay12396/ImAliveGuide/wiki/Configuration-Manager)**: Allows you to get information about the phone and the system that the character is running on, you can get information about the screen height, width, whether or not the screen is off, get the current system time, the current system language and more.
-6. **[DatabaseManager](https://github.com/hay12396/ImAliveGuide/wiki/Database-Manager)**: Allows you to save and retrieve information locally.
-7. **[MenuManager](https://github.com/hay12396/ImAliveGuide/wiki/Menu-Manager)**: Allows you to set/change properties of views in your character menu dynamically.
-8. **[ResourceManager](https://github.com/hay12396/ImAliveGuide/wiki/Resource-Manager)**: Allows you to query information about your character resources.
-9. **[RestManager](https://github.com/hay12396/ImAliveGuide/wiki/Rest-Manager)**: Allows you to perform GET/POST operations against your online backend.
-10. **[SpeechToTextManager](https://github.com/hay12396/ImAliveGuide/wiki/Speech-To-Text-Manager)**: Allows you to transform speech input from the user into text that you can work with.
-11. **[TextToSpeechManager](https://github.com/hay12396/ImAliveGuide/wiki/Text-To-Speech-Manager)**: Allows you to trasform text output into real sound (using the default text to speech engine in the phone).
+1. **[ActionManager](https://github.com/ImAliveApp/ImAliveGuide/wiki/Action-Manager)** Allows you to controls what the user see/hear/feel, it allows you to display a message or an image to the user screen, play a sound from your sound resources, vibrate the phone etc..
+2. **[AwarenessManager](https://github.com/ImAliveApp/ImAliveGuide/wiki/Awareness-Manager)**: Allows your character to be aware of the real environment around the phone, it allows you to get information about the current user activity (running, resting etc..), weather, the location of the user and the places (i.e shops) that are near the current user location.
+3. **[CalendarManager](https://github.com/ImAliveApp/ImAliveGuide/wiki/Calendar-Manager)**: Allows you to query for the upcoming events that the user have in this week from the default user calendar that is set in the phone.
+4. **[CharacterManager](https://github.com/ImAliveApp/ImAliveGuide/wiki/Character-Manager)**: Allows you to get information about the state of your character on the screen (get its x,y coordinates, check if he is being dragged by the user, and get its current drawing rotation).
+5. **[ConfigurationManager](https://github.com/ImAliveApp/ImAliveGuide/wiki/Configuration-Manager)**: Allows you to get information about the phone and the system that the character is running on, you can get information about the screen height, width, whether or not the screen is off, get the current system time, the current system language and more.
+6. **[DatabaseManager](https://github.com/ImAliveApp/ImAliveGuide/wiki/Database-Manager)**: Allows you to save and retrieve information locally.
+7. **[MenuManager](https://github.com/ImAliveApp/ImAliveGuide/wiki/Menu-Manager)**: Allows you to set/change properties of views in your character menu dynamically.
+8. **[ResourceManager](https://github.com/ImAliveApp/ImAliveGuide/wiki/Resource-Manager)**: Allows you to query information about your character resources.
+9. **[RestManager](https://github.com/ImAliveApp/ImAliveGuide/wiki/Rest-Manager)**: Allows you to perform GET/POST operations against your online backend.
+10. **[SpeechToTextManager](https://github.com/ImAliveApp/ImAliveGuide/wiki/Speech-To-Text-Manager)**: Allows you to transform speech input from the user into text that you can work with.
+11. **[TextToSpeechManager](https://github.com/ImAliveApp/ImAliveGuide/wiki/Text-To-Speech-Manager)**: Allows you to trasform text output into real sound (using the default text to speech engine in the phone).
 
 ## Life Cycle:
-Every character script implements the [IAliveAgent](https://github.com/hay12396/SkeletonTemplate/blob/master/SkeletonTemplate/AliveInterfaces/IAliveAgent.ts) interface, that interface is used during the lifecycle of the environment, and when [certain events](https://github.com/hay12396/ImAliveGuide/wiki/Phone-events) happens on the phone.
+Every character script implements the [IAliveAgent](https://github.com/ImAliveApp/SkeletonTemplate/blob/master/SkeletonTemplate/AliveInterfaces/IAliveAgent.ts) interface, that interface is used during the lifecycle of the environment, and when [certain events](https://github.com/ImAliveApp/ImAliveGuide/wiki/Phone-events) happens on the phone.
 
 The methods in this interface are called in this order by the environment:
-![Lifecycle](https://github.com/hay12396/ImAliveGuide/blob/master/Images/methods-lifecycle.png)
+![Lifecycle](https://github.com/ImAliveApp/ImAliveGuide/blob/master/Images/methods-lifecycle.png)
 
 ### IAliveAgent methods:
 1. `onTick`: Called every 250ms, this method gets called only if the phone screen is on, and you recieve the current time on the system in milliseconds (currentTime).
 2. `onBackgroundTick`: Called every 75 minutes, this method gets called only if the phone screen is off, and you recieve the current time on the system in milliseconds (currentTime).
 3. `onStart`: Called once the user activates your character, you will receive a managers handler object (where you can get references to the managers) and a list of disabled permissions (permissions which the user disabled).
-4. `onPhoneEventOccurred`: Called once a [phone event occurred](https://github.com/hay12396/ImAliveGuide/wiki/Phone-events) on the phone (i.e the user connected the phone to a power supply), note that you must register to a phone event in order to be notified when that event happens, you will receive the event name of the event that occurred.
+4. `onPhoneEventOccurred`: Called once a [phone event occurred](https://github.com/ImAliveApp/ImAliveGuide/wiki/Phone-events) on the phone (i.e the user connected the phone to a power supply), note that you must register to a phone event in order to be notified when that event happens, you will receive the event name of the event that occurred.
 5. `onMove`: Called when the user moved(dragged) your character across the screen, you will receive the new (newX, newY) and the old (oldX, oldY) position of the character (can be used to infer the direction of the dragging).
 6. `onRelease`: Called when the user stop moving your character, you will receive the current position (currentX, currentY) of the character on the screen.
 7. `onPick`: Called when the user touch your character (also at the begining of every drag), you will receive the current position (currentX, currentY) of the character on the screen. 
@@ -65,4 +65,4 @@ The methods in this interface are called in this order by the environment:
 * `ActionManager.vibrate` method can be used only once a minute.
 
 ## Script Examples:
-Take a look at our [script examples](https://github.com/hay12396/ImAliveGuide/wiki/script-Examples) if you wish to see how everything works in practice.
+Take a look at our [script examples](https://github.com/ImAliveApp/ImAliveGuide/wiki/script-Examples) if you wish to see how everything works in practice.
