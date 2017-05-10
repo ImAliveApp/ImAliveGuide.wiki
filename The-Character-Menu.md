@@ -1,7 +1,7 @@
 Every character, in addition to their image on the screen, can choose to have its own menu.
 The character menu purpose is to allow you to display important information to the user and in addition to give the user a convenience way to communicate with your character.
 
-![MenuGridExample](https://github.com/hay12396/ImAliveGuide/blob/master/Images/Character%20Menu/Grid-Samples.png)
+![MenuGridExample](https://github.com/ImAliveApp/ImAliveGuide/blob/master/Images/Character%20Menu/Grid-Samples.png)
 
 The menu itself is a 4x6 grid where you can place certain views in.
 The following views are available:
@@ -19,7 +19,7 @@ Each view have two types of properties:
 1. **Static properties**: properties that can NOT be changed outside of the onConfigureMenuItems method, such as the initial x and y of the view in the grid, and its initial height and width.
 2. **Dynamic properties**: properties that can be changed at anytime, such as background color, text color etc..
 
-We configure the views using the [Menu Builder object](https://github.com/hay12396/SkeletonTemplate/blob/master/SkeletonTemplate/AliveEnvironmentObjects/IMenuBuilder.ts) that is received during the "onConfigureMenuItems" method, and we can change dynamic properties of the views at any time using the [Menu Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/SkeletonTemplate/AliveInterfaces/IMenuManager.ts).
+We configure the views using the [Menu Builder object](https://github.com/ImAliveApp/SkeletonTemplate/blob/master/SkeletonTemplate/AliveEnvironmentObjects/IMenuBuilder.ts) that is received during the "onConfigureMenuItems" method, and we can change dynamic properties of the views at any time using the [Menu Manager](https://github.com/ImAliveApp/SkeletonTemplate/blob/master/SkeletonTemplate/AliveInterfaces/IMenuManager.ts).
 
 For example, in order to add a predefined ButtonMenuItem object, we use:
 ```javascript
@@ -32,7 +32,7 @@ The PictureMenuItem view is used to display a picture in the character menu, thi
 It is recommended to use this view as the top view in the menu, and to display your character cover (or any other nice image resource of your choice).
 Here is an example of how to define a PictureMenuItem:
 
-![MenuGrid-WithCover](https://github.com/hay12396/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithCover.png)
+![MenuGrid-WithCover](https://github.com/ImAliveApp/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithCover.png)
 ```javascript
         let picture = new PictureMenuItem();
         picture.InitialX = 0;
@@ -59,7 +59,7 @@ In this example, we defined the PictureMenuItem to be the top view in the menu (
 The ButtonMenuItem view is used as a usual button, it is recommended to use this view when you want to allow the user to communicate with your character.
 Here is an example of how to define a ButtonMenuItem:
 
-![MenuGrid-WithButton](https://github.com/hay12396/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithButton.png)
+![MenuGrid-WithButton](https://github.com/ImAliveApp/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithButton.png)
 ```javascript
         let button = new ButtonMenuItem();
         button.InitialX = 0;
@@ -85,7 +85,7 @@ This view can be used to show things like Health bar, Mana/Stamina bar, progress
 
 Here is an example of how to define a ProgressBarMenuItem:
 
-![MenuGrid-WithProgressBar](https://github.com/hay12396/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithProgressBar.png)
+![MenuGrid-WithProgressBar](https://github.com/ImAliveApp/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithProgressBar.png)
 ```javascript
         let progress = new ProgressBarMenuItem();
         progress.InitialX = 0;
@@ -111,7 +111,7 @@ This view can be used to allow the user to switch between binary states of your 
 
 Here is an example of how to define a CheckBoxMenuItem:
 
-![MenuGrid-WithCheckBox](https://github.com/hay12396/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithCheckBox.png)
+![MenuGrid-WithCheckBox](https://github.com/ImAliveApp/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithCheckBox.png)
 ```javascript
         let checkBox = new CheckBoxMenuItem();
         checkBox.InitialX = 0;
@@ -137,7 +137,7 @@ The TextBoxMenuItem view is used to display text in your menu.
 
 Here is an example of how to define a TextBoxMenuItem:
 
-![MenuGrid-WithTextBox](https://github.com/hay12396/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithTextBox.png)
+![MenuGrid-WithTextBox](https://github.com/ImAliveApp/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithTextBox.png)
 ```javascript
         let textBox = new TextBoxMenuItem();
         textBox.InitialX = 0;
