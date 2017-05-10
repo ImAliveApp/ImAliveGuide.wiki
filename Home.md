@@ -12,7 +12,7 @@
 * [Managers](https://github.com/ImAliveApp/ImAliveGuide/wiki/Managers)
 * [The Character Menu](https://github.com/ImAliveApp/ImAliveGuide/wiki/The-Character-Menu)
 * [Phone events](https://github.com/ImAliveApp/ImAliveGuide/wiki/Phone-events)
-* [script Examples](https://github.com/ImAliveApp/ImAliveGuide/wiki/Script-Examples)
+* [Script Examples](https://github.com/ImAliveApp/ImAliveGuide/wiki/Script-Examples)
 
 ### [Resources](https://github.com/hay12396/ImAliveGuide/wiki/Resources)
 ### [How to](https://github.com/hay12396/ImAliveGuide/wiki/How-to)
