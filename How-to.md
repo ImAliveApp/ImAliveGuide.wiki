@@ -1,5 +1,5 @@
-* [Create a new character](https://github.com/hay12396/ImAliveGuide/wiki/How-to:-create-a-character)
+* [Create a new character](https://github.com/ImAliveApp/ImAliveGuide/wiki/How-to:-create-a-character)
 
-* [Build and upload a character code](https://github.com/hay12396/ImAliveGuide/wiki/How-to:-Build-and-upload-a-character-code)
+* [Build and upload a character script](https://github.com/ImAliveApp/ImAliveGuide/wiki/How-to:-Build-and-publish-character-script)
 
-* [Publish/Unpublish your character](https://github.com/hay12396/ImAliveGuide/wiki/How-to:-Publish-your-character)
+* [Publish/Unpublish your character](https://github.com/ImAliveApp/ImAliveGuide/wiki/How-to:-Publish-your-character)
