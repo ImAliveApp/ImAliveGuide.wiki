@@ -7,7 +7,7 @@
 
 In order to create a character, we will need to perform the following steps:
 
-1.  Navigate to [our website](http://skeleton20170119054239.azurewebsites.net/).
+1.  Navigate to [our website](https://imaliveweb.com/).
 
 2.  Login to your user (using the Login button at the top right of the page).
 [[https://github.com/hay12396/ImAliveGuide/blob/master/Images/Character%20Creation%20guide%20images/Login-Step.png]]
