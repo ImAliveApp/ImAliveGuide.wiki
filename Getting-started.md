@@ -1,7 +1,7 @@
 ## Prerequisites:
 * [ImAlive Application](http://www.google.com)
 * [Visual Studio](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15)
-* [Script template](https://github.com/hay12396/SkeletonTemplate)
+* [Script template](https://github.com/ImAliveApp/SkeletonTemplate)
 
 ### Installation:
 1. Download and install visual studio 2017 ([Community Edition](https://www.visualstudio.com/thank-you-downloading-visual-studio/?sku=Community&rel=15)).
