@@ -7,7 +7,7 @@ interface IDatabaseManager {
 ```
 
 ## Responsibility
-The [Database Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/SkeletonTemplate/AliveInterfaces/IDatabaseManager.ts)  responsibility is to allow you to save and retrieve information locally.
+The [Database Manager](https://github.com/ImAliveApp/SkeletonTemplate/blob/master/SkeletonTemplate/AliveInterfaces/IDatabaseManager.ts)  responsibility is to allow you to save and retrieve information locally.
 
 ## Methods:
 1. `saveObject`: Allows you to save an object to the local database.
@@ -31,6 +31,10 @@ The [Database Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/
 
 ## Important Notes:
 * The local database is a key-value database, every save to the database will require you to supply a key and a value and any get request will require you to supply the key that is associate with the object.
+
+* The maximum amount of objects that you can save is 100.
+
+* The maximum length of an object that you can save is 1000 characters.
 
 * The keys in the database are unique, if you will try to save two objects with the same key, an override will occur.
 
