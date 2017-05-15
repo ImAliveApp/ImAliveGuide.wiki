@@ -1,7 +1,11 @@
 ## Characters:
 1. The [Pirate character](https://github.com/ImAliveApp/PirateCharacter): this is an example of a character that uses both image and sound resources, this character is always displayed on the screen, he is very reactive to the user actions on the phone (his mood will change depending on what the user does with his phone).
 
-2. The [SMS-reader character](https://github.com/ImAliveApp/SMSReaderCharacter): this is an example of a character that uses the [character menu](https://github.com/ImAliveApp/ImAliveGuide/wiki/The-Character-Menu) and the TextToSpeech engine of the users phone, once the user will receive a sms, this character will read the content of the sms to the user.
+2. The [SMS-reader character](https://github.com/ImAliveApp/SMSReaderCharacter): this is an example of a character that uses the [character menu](https://github.com/ImAliveApp/ImAliveGuide/wiki/The-Character-Menu) and the TextToSpeech, once the user will receive a sms, this character will read the content of the sms to the user.
+
+3. The [bunBUN character](https://github.com/ImAliveApp/bunBUNCharacter): This is an example of a character that has two different states (and his name is derived from that):
+* bun: the default state is a cute little bunny who loves when users are playing with him, but something happens when he gets mad.
+* BUN: this state may get activated by the users actions (or lack of actions), if the user decides to continuously annoy bun, bun will change his state to a terrifying monsters that will do anything he can to scare and attack the user (in entertaining ways).
 
 ## Templates:
 1. The [Skeleton template](https://github.com/ImAliveApp/SkeletonTemplate) is the **base** template for all of the characters, use this as a startup point if you want to persuit your own idea.
