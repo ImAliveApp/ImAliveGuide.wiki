@@ -26,7 +26,7 @@ The [Action Manager](https://github.com/hay12396/SkeletonTemplate/blob/master/Sk
 6. `animateAlpha`: Allows you to change the alpha (A.K.A opacity) of the image resource that you draw to the screen, it accepts a float value (0-1) of your goal alpha and the duration (how long would you like the animation it to take).
 7. `draw`: Allows you to draw an image resource to the screen, it accepts the name of the image resource that you wish to draw, the resize ratio that you wish the system to use and whether or not to draw the image mirrored.
 8. `vibrate`: Allows you to vibrate the phone, it accepts the duration that you wish the vibration to take.
-9. `rotateImage`: Allows you to rotate the image resource that you draw on the screen, it accepts the degree of the rotation and the duration of the rotation.
+9. `rotateImage`: Allows you to rotate the image resource that you draw on the screen, it accepts the degree of the rotation and the duration of the rotation, it will set the rotation to the degree value.
 10. `resetDrawingState`: Allows you to reset the state of the image resource on the screen to its original state (with its normal rotation and alpha).
 11 `terminate`: Allows you to terminate your current character session (this will result in your character being stopped by the system).
 
