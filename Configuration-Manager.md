@@ -46,7 +46,4 @@ The [Configuration Manager](https://github.com/hay12396/SkeletonTemplate/blob/ma
 ## Important Notes:
 * The screen orientation can be PORTRAIT (integer value of 1) or LANDSCAPE (integer value of 2).
 
-* The value that the `getCurrentSurfaceAngle` method returns is between 0-360:
-
-
 * The maximal resize ratio is varying depending on the device that runs the app, attempting to draw an image resource with a resize ratio that is greater than the maximal resize ratio will result with the system drawing the image using the maximal resize ratio.
