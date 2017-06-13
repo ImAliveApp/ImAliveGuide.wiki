@@ -41,7 +41,12 @@ The [Configuration Manager](https://github.com/hay12396/SkeletonTemplate/blob/ma
 
 * You can use the `getSystemCountry` or `getSystemISO3Country` methods to know where the user is from and then direct your character to speak aout topics that are related to the user country.
 
+* You can use the `getCurrentSurfaceAngle` method to simulate gravity for your character, this method returns a value between 0-360 like in the following way: ![Directions](https://github.com/ImAliveApp/ImAliveGuide/blob/master/Images/directions.png)
+
 ## Important Notes:
 * The screen orientation can be PORTRAIT (integer value of 1) or LANDSCAPE (integer value of 2).
+
+* The value that the `getCurrentSurfaceAngle` method returns is between 0-360:
+
 
 * The maximal resize ratio is varying depending on the device that runs the app, attempting to draw an image resource with a resize ratio that is greater than the maximal resize ratio will result with the system drawing the image using the maximal resize ratio.
