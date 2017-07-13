@@ -32,6 +32,7 @@ There are 11 managers provided by the environment:
 9. **[RestManager](https://github.com/ImAliveApp/ImAliveGuide/wiki/Rest-Manager)**: Allows you to perform GET/POST operations against your online backend.
 10. **[SpeechToTextManager](https://github.com/ImAliveApp/ImAliveGuide/wiki/Speech-To-Text-Manager)**: Allows you to transform speech input from the user into text that you can work with.
 11. **[TextToSpeechManager](https://github.com/ImAliveApp/ImAliveGuide/wiki/Text-To-Speech-Manager)**: Allows you to trasform text output into real sound (using the default text to speech engine in the phone).
+12. **[InformationManager](https://github.com/ImAliveApp/ImAliveGuide/wiki/Information-Manager)**: Allows you to get information about the user (his Full name and Id) and to get global information such as which characters are downloaded on the device.
 
 ## Life Cycle:
 Every character script implements the [IAliveAgent](https://github.com/ImAliveApp/SkeletonTemplate/blob/master/SkeletonTemplate/AliveInterfaces/IAliveAgent.ts) interface, that interface is used during the lifecycle of the environment, and when [certain events](https://github.com/ImAliveApp/ImAliveGuide/wiki/Phone-events) happens on the phone.
