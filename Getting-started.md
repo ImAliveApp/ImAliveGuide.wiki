@@ -9,7 +9,7 @@
 ![select typescript](https://github.com/ImAliveApp/ImAliveGuide/blob/master/Images/typescript_install_option.gif)
 3. Download a [Script template](https://github.com/ImAliveApp/ImAliveGuide/wiki/Script-Examples).
 
-The script template is just a normal Visual studio Typescript project, so once you have everything install, you can run the template using Visual studio.
+The script template is just a normal Visual Studio Typescript project, so once you have everything install, you can run the template using Visual studio.
 
 ### Architecture
 The system is composed of two parts:
