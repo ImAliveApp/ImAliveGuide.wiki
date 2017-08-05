@@ -11,7 +11,7 @@ In order to create a character, we will need to perform the following steps:
 
 2.  Login to your user (using the Login button at the top right of the page).
 [[https://github.com/ImAliveApp/ImAliveGuide/blob/master/Images/Character%20Creation%20guide%20images/Login-Step.png]]
-3.  Navigate to our profile (using the Profile button at the top right of the page).
+3.  Navigate to your profile (using the Profile button at the top right of the page).
 [[https://github.com/ImAliveApp/ImAliveGuide/blob/master/Images/Character%20Creation%20guide%20images/Profile%20Step.png]]
 4.  Navigate to the CREATIONS tab.
 [[https://github.com/ImAliveApp/ImAliveGuide/blob/master/Images/Character%20Creation%20guide%20images/Creations-step.png]]
