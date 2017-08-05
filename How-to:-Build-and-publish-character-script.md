@@ -13,7 +13,7 @@ Once you are done writing the script, you need to build the project and link the
 
 3. **Upload your script**: Go to the page of your character in the website, click the "Change script" button at the left-top of the page, select your script and click "Save".
 
-That's it! your script is now linked to your character, users that download/update your character will have the new script now.
+That's it! your script is now linked to your character, users that download/update your character will now have the new script.
 
 ## Important Notes:
 * Because of a bug in the Typescript environment, all inheritance classes must be written in the same file, where if class **A** is a subclass of class **B**, it **MUST** be written below class **B** in the file.
