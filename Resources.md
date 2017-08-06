@@ -1,4 +1,4 @@
-For your character to be really entertaining, you should add resources to it, so that in the right time you could use them to get affection from the users.
+For your character to really be entertaining, you should add resources to it, so that in the right time you could use them to get affection from the users.
 But not any type of file is allowed, and the allowed types have some rules enforced by the system that you have to follow.
 
 ## Images:
@@ -7,7 +7,7 @@ It is recommended for character creators to upload _sprites_ or _gifs_ of their 
 
 **Sizes and formats**:
 
-The system accepts .Gif, .Png, .Jpg, .Jpeg files, their Height must be **exactly** 150px.
+The system accepts .Gif, .Png, .Jpg and .Jpeg files, their Height must be **exactly** 150px.
 
 An image resource size must not exceed 5MB.
 
@@ -19,9 +19,9 @@ Sound resources can be played by your character, their main purpose is to allow 
 
 **Sizes and formats**:
 
-The system accepts .Wav, .AAC files.
+The system accepts .Wav and .AAC files.
 
 A sound resource size must not exceed 5MB.
 
 ## Note:
-**A combination of both Image and Sound resources will get your character much more sympathy from the users!**
+**A combination of both Image and Sound resources will give your character much more depth and interaction with the user!**
