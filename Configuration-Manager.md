@@ -14,6 +14,7 @@ interface IConfigurationManager {
     getSystemISO3Language(): string;
     getSystemCountry(): string;
     getSystemISO3Country(): string;
+    getRingerMode(): string;
 };
 ```
 
@@ -35,6 +36,7 @@ The [Configuration Manager](https://github.com/hay12396/SkeletonTemplate/blob/ma
 12. `getSystemISO3Language`: Allows you to get the main language of the system in the [ISO 639-2](https://www.loc.gov/standards/iso639-2/php/code_list.php) form.
 13. `getSystemCountry`: Allows you to get the country of the user.
 14. `getSystemISO3Country`: Allows you to get the country of the user in the [ISO3](https://unstats.un.org/unsd/tradekb/Knowledgebase/Country-Code) form.
+15. `getRingerMode`: Allows you to get the current Ringer Mode of the phone (Normal/Vibrate/Silent).
 
 ## Use cases (ideas):
 * You can use the `getSystemLanguage` or `getSystemISO3Language` to get the system language in order to know which language pack should you use when you speak to the character (using the showMessage method or the Text-To-Speech engine).
