@@ -31,7 +31,7 @@ There are 11 managers provided by the environment:
 8. **[ResourceManager](https://github.com/ImAliveApp/ImAliveGuide/wiki/Resource-Manager)**: Allow's you to query information about your character's resources.
 9. **[RestManager](https://github.com/ImAliveApp/ImAliveGuide/wiki/Rest-Manager)**: Allow's you to perform GET/POST operations against your online backend server.
 10. **[SpeechToTextManager](https://github.com/ImAliveApp/ImAliveGuide/wiki/Speech-To-Text-Manager)**: Allow's you to transform speech input from the user into text that the character can work with.
-11. **[TextToSpeechManager](https://github.com/ImAliveApp/ImAliveGuide/wiki/Text-To-Speech-Manager)**: Allow's you to transform text output from the character into sounds (using the default text to speech engine in the phone).
+11. **[TextToSpeechManager](https://github.com/ImAliveApp/ImAliveGuide/wiki/Text-To-Speech-Manager)**: Allow's you to transform text output from the character into real sounds (using the default text to speech engine in the phone).
 12. **[InformationManager](https://github.com/ImAliveApp/ImAliveGuide/wiki/Information-Manager)**: Allow's you to get information about the user (his full name and Id) and get global information such as which characters are downloaded on the device.
 
 ## Life Cycle:
