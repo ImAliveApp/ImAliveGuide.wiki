@@ -10,8 +10,11 @@ The following views are available:
 2. **ButtonMenuItem**: used as a normal button.
 3. **PictureMenuItem**: a Picture view, used to display an image from your resources.
 4. **CheckBoxMenuItem**: a CheckBox view, an on/off view.
-5. **TextBoxMenuItem**: a TextBox view, used to display text.
-6. **ProgressBarMenuItem**: a Progress bar view.
+5. **SwitchMenuItem**: a CheckBox view, an on/off view.
+6. **TextBoxMenuItem**: a TextBox view, used to display text.
+7. **ProgressBarMenuItem**: a Progress bar view.
+8. **HyperLinkMenuItem***: a HyperLink view (opens a webpage in the browser when clicked).
+
 
 This views are defined in the `onConfigureMenuItems` method.
 Each view have two types of properties:
