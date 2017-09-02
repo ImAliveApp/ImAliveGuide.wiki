@@ -108,26 +108,26 @@ Here is an example of how to define a ProgressBarMenuItem:
 1. **Static**: InitialX, InitialY, Height, Width, Name.
 2. **Dynamic**: TextColor, FrontColor (of the filled part), Background color (unfilled part), Progress (current progress), MaxProgress.
 
-### CheckBoxMenuItem:
-The CheckBox view is used to display an On/Off property.
+### SwitchMenuItem:
+The Switch view is used to display an On/Off property.
 This view can be used to allow the user to switch between binary states of your logic.
 
-Here is an example of how to define a CheckBoxMenuItem:
+Here is an example of how to define a SwitchMenuItem:
 
 ![MenuGrid-WithCheckBox](https://github.com/ImAliveApp/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithCheckBox.png)
 ```javascript
-        let checkBox = new CheckBoxMenuItem();
-        checkBox.InitialX = 0;
-        checkBox.InitialY = 0;
-        checkBox.Height = 1;
-        checkBox.Width = 2;
-        checkBox.Name = "checkBox";
-        checkBox.Text = "Checked";
-        checkBox.TextColor = "#FFFFFF";
-        checkBox.FrontColor = "#F56CA4";
-        checkBox.BackgroundColor = "#000000";
-        checkBox.Checked = true;
-        checkBox.UncheckedText = "Unchecked";
+        let switch= new SwitchMenuItem();
+        switch.InitialX = 0;
+        switch.InitialY = 0;
+        switch.Height = 1;
+        switch.Width = 2;
+        switch.Name = "checkBox";
+        switch.Text = "Checked";
+        switch.TextColor = "#FFFFFF";
+        switch.FrontColor = "#F56CA4";
+        switch.BackgroundColor = "#000000";
+        switch.Checked = true;
+        switch.UncheckedText = "Unchecked";
 ```
 
 **Properties**:
