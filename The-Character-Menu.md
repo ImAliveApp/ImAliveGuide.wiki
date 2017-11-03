@@ -160,6 +160,31 @@ In this example, we placed the TextBoxMenuItem at (0,0) up to (2,1).
 1. **Static**: InitialX, InitialY, Height, Width, Name.
 2. **Dynamic**: Text, TextColor, BackgroundColor.
 
+### HyperLinkMenuItem:
+A HyperLink view that opens a webpage in the browser when clicked.
+This view can be used to open a link of your choice.
+
+Here is an example of how to define a HyperLinkMenuItem:
+
+![MenuGrid-WithHyperLink](https://github.com/ImAliveApp/ImAliveGuide/blob/master/Images/Character%20Menu/MenuGrid-WithHyperLink.png)
+```javascript
+        let hyperLink = new HyperLinkMenuItem();
+        hyperLink.InitialX = 0;
+        hyperLink.InitialY = 0;
+        hyperLink.Height = 1;
+        hyperLink.Width = 2;
+        hyperLink.TextColor = "#FFFFFF";
+        hyperLink.BackgroundColor = "#000000";
+        hyperLink.Name = "healthProgress";
+        hyperLink.Text = "Example";
+        hyperLink.Link = "https://youtu.be/5jXX2M0c_2M"
+```
+
+**Properties**:
+
+1. **Static**: InitialX, InitialY, Height, Width, Name.
+2. **Dynamic**: TextColor (of the filled part), Background color, Text, Link.
+
 ### MenuHeader:
 This view is available in every character menu, it holds a cancel button (which turns off the character) and a minimize button (which minimizes the character menu).
 
