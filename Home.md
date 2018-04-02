@@ -1,4 +1,3 @@
-## In Depth:
 ### [Getting Started](https://github.com/ImAliveApp/ImAliveGuide/wiki/Getting-started)
 ### [The Character script](https://github.com/ImAliveApp/ImAliveGuide/wiki/The-Character-script)
 * [Managers](https://github.com/ImAliveApp/ImAliveGuide/wiki/Managers)
